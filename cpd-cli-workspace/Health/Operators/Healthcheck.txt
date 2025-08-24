@@ -1,0 +1,107 @@
+
+Health Check Report                                              
+                                              
+Pod Healthcheck                               
+Checks if all relevant pods are up and running
+[32m[SUCCESS...] [0m                                                                                             
+                                                            
+Pod Usage Healthcheck                                       
+Checks if pod resource usage is within CPU and memory limits
+[32m[SUCCESS...] [0m                                                                                                
+                                                 
+Cluster Service Versions Healthcheck             
+Checks if cluster service versions have succeeded
+[32m[SUCCESS...] [0m                                                                       
+                                   
+Catalog Source Healthcheck         
+Checks if catalog sources are ready
+[34m[SKIP...] [0m                                                                                       
+                                                              
+Install Plan Healthcheck                                      
+Checks if approval policies of the install plans are automatic
+[32m[SUCCESS...] [0m                                                                                              
+                                             
+Subscriptions Healthcheck                    
+Checks if subscriptions have an installed CSV
+[32m[SUCCESS...] [0m                                                                   
+                                   
+Persistent Volume Claim Healthcheck
+Checks if PVCs are bound           
+[34m[SKIP...] [0m                                                                                
+                                                       
+Deployment Healthcheck                                 
+Checks if deployments have the desired replicas running
+[32m[SUCCESS...] [0m                                                                                                       
+                                                             
+Namespace Scopes Healthcheck                                 
+Checks if namespace scopes of namespace members are validated
+[34m[SKIP...] [0m                                                                                                            
+                                                         
+Stateful Set Healthcheck                                 
+Checks if stateful sets have the desired replicas running
+[34m[SKIP...] [0m                                                                                                        
+                                                         
+Common Services Healthcheck                              
+Checks if the commonservice custom resource has succeeded
+[34m[SKIP...] [0m                                                                                        
+                                         
+Custom Resource Healthcheck              
+Checks if custom resources have succeeded
+[34m[SKIP...] [0m                                                                         
+                                          
+Operand Requests Healthcheck              
+Checks if the operand requests are running
+[34m[SKIP...] [0m                                
+Health Check Report                                              
+                                              
+Pod Healthcheck                               
+Checks if all relevant pods are up and running
+[32m[SUCCESS...] [0m                                                                                             
+                                                            
+Pod Usage Healthcheck                                       
+Checks if pod resource usage is within CPU and memory limits
+[32m[SUCCESS...] [0m                                                                                                
+                                                 
+Cluster Service Versions Healthcheck             
+Checks if cluster service versions have succeeded
+[32m[SUCCESS...] [0m                                                                       
+                                   
+Catalog Source Healthcheck         
+Checks if catalog sources are ready
+[34m[SKIP...] [0m                                                                                       
+                                                              
+Install Plan Healthcheck                                      
+Checks if approval policies of the install plans are automatic
+[32m[SUCCESS...] [0m                                                                                              
+                                             
+Subscriptions Healthcheck                    
+Checks if subscriptions have an installed CSV
+[32m[SUCCESS...] [0m                                                                   
+                                   
+Persistent Volume Claim Healthcheck
+Checks if PVCs are bound           
+[34m[SKIP...] [0m                                                                                
+                                                       
+Deployment Healthcheck                                 
+Checks if deployments have the desired replicas running
+[32m[SUCCESS...] [0m                                                                                                       
+                                                             
+Namespace Scopes Healthcheck                                 
+Checks if namespace scopes of namespace members are validated
+[34m[SKIP...] [0m                                                                                                            
+                                                         
+Stateful Set Healthcheck                                 
+Checks if stateful sets have the desired replicas running
+[34m[SKIP...] [0m                                                                                                        
+                                                         
+Common Services Healthcheck                              
+Checks if the commonservice custom resource has succeeded
+[34m[SKIP...] [0m                                                                                        
+                                         
+Custom Resource Healthcheck              
+Checks if custom resources have succeeded
+[34m[SKIP...] [0m                                                                         
+                                          
+Operand Requests Healthcheck              
+Checks if the operand requests are running
+[34m[SKIP...] [0m                                

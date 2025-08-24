@@ -1,0 +1,1357 @@
+[0;36m
+==================================================
+   IBM Software Hub Installation Script
+   OpenShift Container Platform on AWS
+==================================================
+[0m
+[0;34m[INFO][0m Installation started at Thu Aug 21 22:18:00 EDT 2025
+[0;34m[INFO][0m Log file: /Users/glenio.borges/workspace/ibm-software-hub/ibm-software-hub-install.log
+[0;34m[INFO][0m Starting Client Workstation Setup
+[0;35m[STEP][0m Phase 1: Client Workstation Setup
+[0;34m[INFO][0m Checking required tools...
+[0;34m[INFO][0m cpd-cli version: unknown
+[0;34m[INFO][0m Checking AWS credentials...
+[0;31m[ERROR][0m AWS credentials not configured or invalid
+[0;34m[INFO][0m Please run 'aws configure' to set up your credentials
+[0;34m[INFO][0m Cleaning up temporary files...
+[0;36m
+==================================================
+   IBM Software Hub Installation Script
+   Cluster Access Only Mode
+==================================================
+[0m
+[0;34m[INFO][0m Installation started at Thu Aug 21 22:21:55 EDT 2025
+[0;34m[INFO][0m Log file: /Users/glenio.borges/workspace/ibm-software-hub/ibm-software-hub-install.log
+[0;34m[INFO][0m Starting Prerequisites Check
+[0;35m[STEP][0m Phase 1: Prerequisites Check
+[0;34m[INFO][0m Checking required tools...
+[0;34m[INFO][0m cpd-cli version: unknown
+[0;32m[SUCCESS][0m Phase 1 completed successfully
+[0;32m[SUCCESS][0m Prerequisites Check completed
+[0;32m[SUCCESS][0m Configuration saved to /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Cleaning up temporary files...
+[0;36m
+==================================================
+   IBM Software Hub Installation Script
+   Cluster Access Only Mode
+==================================================
+[0m
+[0;34m[INFO][0m Installation started at Thu Aug 21 22:22:12 EDT 2025
+[0;34m[INFO][0m Log file: /Users/glenio.borges/workspace/ibm-software-hub/ibm-software-hub-install.log
+[0;34m[INFO][0m Configuration loaded from /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Cleaning up temporary files...
+[0;36m
+==================================================
+   IBM Software Hub Installation Script
+   Cluster Access Only Mode
+==================================================
+[0m
+[0;34m[INFO][0m Installation started at Thu Aug 21 22:22:50 EDT 2025
+[0;34m[INFO][0m Log file: /Users/glenio.borges/workspace/ibm-software-hub/ibm-software-hub-install.log
+[0;34m[INFO][0m Configuration loaded from /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Using existing configuration
+[0;34m[INFO][0m Starting Prerequisites Check
+[0;35m[STEP][0m Phase 1: Prerequisites Check
+[0;34m[INFO][0m Checking required tools...
+[0;34m[INFO][0m cpd-cli version: unknown
+[0;32m[SUCCESS][0m Phase 1 completed successfully
+[0;32m[SUCCESS][0m Prerequisites Check completed
+[0;32m[SUCCESS][0m Configuration saved to /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Starting Cluster Verification
+[0;35m[STEP][0m Phase 2: Cluster Verification
+[0;34m[INFO][0m Connected to cluster: itzocp-697000z586-acc-jxng6
+[0;34m[INFO][0m OpenShift version: 4.15.56
+[0;34m[INFO][0m Cluster platform: AWS
+[0;34m[INFO][0m Checking for cert-manager operator...
+[1;33m[WARNING][0m cert-manager operator not found
+[0;34m[INFO][0m Installing cert-manager operator...
+[0;34m[INFO][0m Waiting for cert-manager operator to be ready...
+[0;34m[INFO][0m Waiting... (10/300 seconds)
+[0;34m[INFO][0m Waiting... (20/300 seconds)
+[0;34m[INFO][0m Waiting... (30/300 seconds)
+[0;34m[INFO][0m Waiting... (40/300 seconds)
+[0;34m[INFO][0m Waiting... (50/300 seconds)
+[0;34m[INFO][0m Waiting... (60/300 seconds)
+[0;34m[INFO][0m Waiting... (70/300 seconds)
+[0;34m[INFO][0m Waiting... (80/300 seconds)
+[0;34m[INFO][0m Waiting... (90/300 seconds)
+[0;34m[INFO][0m Waiting... (100/300 seconds)
+[0;34m[INFO][0m Waiting... (110/300 seconds)
+[0;34m[INFO][0m Waiting... (120/300 seconds)
+[0;34m[INFO][0m Waiting... (130/300 seconds)
+[0;34m[INFO][0m Waiting... (140/300 seconds)
+[0;34m[INFO][0m Waiting... (150/300 seconds)
+[0;34m[INFO][0m Waiting... (160/300 seconds)
+[0;34m[INFO][0m Waiting... (170/300 seconds)
+[0;34m[INFO][0m Waiting... (180/300 seconds)
+[0;34m[INFO][0m Waiting... (190/300 seconds)
+[0;34m[INFO][0m Waiting... (200/300 seconds)
+[0;34m[INFO][0m Waiting... (210/300 seconds)
+[0;34m[INFO][0m Waiting... (220/300 seconds)
+[0;34m[INFO][0m Waiting... (230/300 seconds)
+[0;34m[INFO][0m Waiting... (240/300 seconds)
+[0;34m[INFO][0m Waiting... (250/300 seconds)
+[0;34m[INFO][0m Waiting... (260/300 seconds)
+[0;34m[INFO][0m Waiting... (270/300 seconds)
+[0;34m[INFO][0m Waiting... (280/300 seconds)
+[0;34m[INFO][0m Waiting... (290/300 seconds)
+[0;34m[INFO][0m Waiting... (300/300 seconds)
+[0;32m[SUCCESS][0m cert-manager operator installed successfully
+[0;34m[INFO][0m Checking available storage classes...
+[0;34m[INFO][0m Available storage classes:
+[0;34m[INFO][0m   - gp2-csi
+[0;34m[INFO][0m   - gp3-csi (default)
+[0;32m[SUCCESS][0m Phase 2 completed successfully
+[0;32m[SUCCESS][0m Cluster Verification completed
+[0;32m[SUCCESS][0m Configuration saved to /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Starting Configuration Collection
+[0;35m[STEP][0m Phase 3: Configuration Collection
+[0;34m[INFO][0m IBM Entitlement API Key is required to access the IBM Entitled Registry
+[0;34m[INFO][0m You can obtain your key from: https://myibm.ibm.com/products-services/containerlibrary
+[0;34m[INFO][0m Configuring storage...
+[0;34m[INFO][0m Available IBM Software Hub services:
+[0;34m[INFO][0m Select services to install (comma-separated):
+[0;34m[INFO][0m 1. watson-studio
+[0;34m[INFO][0m 2. watson-machine-learning
+[0;34m[INFO][0m 3. watson-discovery
+[0;34m[INFO][0m 4. cognos-analytics
+[0;34m[INFO][0m 5. datastage
+[0;34m[INFO][0m 6. data-virtualization
+[0;34m[INFO][0m 7. db2
+[0;34m[INFO][0m 8. db2-warehouse
+[0;34m[INFO][0m 9. openscale
+[0;34m[INFO][0m 10. watson-assistant
+[0;34m[INFO][0m 11. watsonx-ai
+[0;34m[INFO][0m 12. watsonx-data
+[0;34m[INFO][0m 13. watsonx-governance
+[0;34m[INFO][0m Selected services: watsonx-data
+[0;32m[SUCCESS][0m Configuration saved to /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;32m[SUCCESS][0m Phase 3 completed successfully
+[0;32m[SUCCESS][0m Configuration Collection completed
+[0;32m[SUCCESS][0m Configuration saved to /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Starting Cluster Preparation
+[0;35m[STEP][0m Phase 4: Cluster Preparation
+[0;34m[INFO][0m Updating global image pull secret...
+[0;32m[SUCCESS][0m Global image pull secret updated
+[0;34m[INFO][0m Creating operators namespace: cpd-operators
+[0;34m[INFO][0m Installing IBM Operator Catalog...
+[0;34m[INFO][0m Waiting for IBM Operator Catalog to be ready...
+[0;34m[INFO][0m Installing IBM License Service...
+[0;34m[INFO][0m Installing scheduling service...
+[1;33m[WARNING][0m Scheduling service installation failed, but continuing...
+[0;32m[SUCCESS][0m Phase 4 completed successfully
+[0;32m[SUCCESS][0m Cluster Preparation completed
+[0;32m[SUCCESS][0m Configuration saved to /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Starting Instance Preparation
+[0;35m[STEP][0m Phase 5: Instance Preparation
+[0;34m[INFO][0m Creating instance namespace: cpd-instance
+[0;34m[INFO][0m Setting up pull secrets in instance namespace...
+[0;34m[INFO][0m Creating service accounts and permissions...
+[0;32m[SUCCESS][0m Phase 5 completed successfully
+[0;32m[SUCCESS][0m Instance Preparation completed
+[0;32m[SUCCESS][0m Configuration saved to /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Starting Software Hub Installation
+[0;35m[STEP][0m Phase 6: Software Hub Installation
+[0;34m[INFO][0m Installing IBM Software Hub operators...
+[0;34m[INFO][0m Installing foundational services...
+[1;33m[WARNING][0m Foundational services installation had issues, but continuing...
+[0;34m[INFO][0m Installing IBM Software Hub operator...
+[0;31m[ERROR][0m Failed to install IBM Software Hub operator
+[0;34m[INFO][0m Cleaning up temporary files...
+[0;36m
+==================================================
+   IBM Software Hub Installation Script
+   Cluster Access Only Mode
+==================================================
+[0m
+[0;34m[INFO][0m Installation started at Thu Aug 21 22:32:57 EDT 2025
+[0;34m[INFO][0m Log file: /Users/glenio.borges/workspace/ibm-software-hub/ibm-software-hub-install.log
+[0;34m[INFO][0m Configuration loaded from /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Using existing configuration
+[0;34m[INFO][0m Starting Prerequisites Check
+[0;35m[STEP][0m Phase 1: Prerequisites Check
+[0;34m[INFO][0m Checking required tools...
+[0;34m[INFO][0m cpd-cli version: 14.2.0
+[0;32m[SUCCESS][0m Phase 1 completed successfully
+[0;32m[SUCCESS][0m Prerequisites Check completed
+[0;32m[SUCCESS][0m Configuration saved to /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Starting Cluster Verification
+[0;35m[STEP][0m Phase 2: Cluster Verification
+[0;34m[INFO][0m Connected to cluster: itzocp-697000z586-acc-jxng6
+[0;34m[INFO][0m OpenShift version: 4.15.56
+[0;34m[INFO][0m Cluster platform: AWS
+[0;34m[INFO][0m Checking for cert-manager operator...
+[1;33m[WARNING][0m cert-manager operator not found
+[0;34m[INFO][0m Installing cert-manager operator...
+[0;34m[INFO][0m Waiting for cert-manager operator to be ready...
+[0;34m[INFO][0m Waiting... (10/300 seconds)
+[0;34m[INFO][0m Waiting... (20/300 seconds)
+[0;34m[INFO][0m Waiting... (30/300 seconds)
+[0;34m[INFO][0m Waiting... (40/300 seconds)
+[0;31m[ERROR][0m Installation interrupted
+[0;34m[INFO][0m Cleaning up temporary files...
+[0;36m
+==================================================
+   IBM Software Hub Installation Script
+   Cluster Access Only Mode
+==================================================
+[0m
+[0;34m[INFO][0m Installation started at Thu Aug 21 22:34:35 EDT 2025
+[0;34m[INFO][0m Log file: /Users/glenio.borges/workspace/ibm-software-hub/ibm-software-hub-install.log
+[0;34m[INFO][0m Configuration loaded from /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Using existing configuration
+[0;34m[INFO][0m Starting Prerequisites Check
+[0;35m[STEP][0m Phase 1: Prerequisites Check
+[0;34m[INFO][0m Checking required tools...
+[0;34m[INFO][0m cpd-cli version: 14.2.0
+5.2.0
+[0;32m[SUCCESS][0m Phase 1 completed successfully
+[0;32m[SUCCESS][0m Prerequisites Check completed
+[0;32m[SUCCESS][0m Configuration saved to /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Starting Cluster Verification
+[0;35m[STEP][0m Phase 2: Cluster Verification
+[0;34m[INFO][0m Connected to cluster: itzocp-697000z586-acc-jxng6
+[0;34m[INFO][0m OpenShift version: 4.15.56
+[0;34m[INFO][0m Cluster platform: AWS
+[0;34m[INFO][0m Checking for cert-manager operator...
+[1;33m[WARNING][0m cert-manager operator not found
+[0;34m[INFO][0m Installing cert-manager operator...
+[0;34m[INFO][0m Waiting for cert-manager operator to be ready...
+[0;34m[INFO][0m Waiting... (10/300 seconds)
+[0;34m[INFO][0m Waiting... (20/300 seconds)
+[0;34m[INFO][0m Waiting... (30/300 seconds)
+[0;34m[INFO][0m Waiting... (40/300 seconds)
+[0;34m[INFO][0m Waiting... (50/300 seconds)
+[0;34m[INFO][0m Waiting... (60/300 seconds)
+[0;34m[INFO][0m Waiting... (70/300 seconds)
+[0;34m[INFO][0m Waiting... (80/300 seconds)
+[0;34m[INFO][0m Waiting... (90/300 seconds)
+[0;34m[INFO][0m Waiting... (100/300 seconds)
+[0;34m[INFO][0m Waiting... (110/300 seconds)
+[0;34m[INFO][0m Waiting... (120/300 seconds)
+[0;34m[INFO][0m Waiting... (130/300 seconds)
+[0;34m[INFO][0m Waiting... (140/300 seconds)
+[0;34m[INFO][0m Waiting... (150/300 seconds)
+[0;34m[INFO][0m Waiting... (160/300 seconds)
+[0;34m[INFO][0m Waiting... (170/300 seconds)
+[0;34m[INFO][0m Waiting... (180/300 seconds)
+[0;34m[INFO][0m Waiting... (190/300 seconds)
+[0;34m[INFO][0m Waiting... (200/300 seconds)
+[0;34m[INFO][0m Waiting... (210/300 seconds)
+[0;34m[INFO][0m Waiting... (220/300 seconds)
+[0;34m[INFO][0m Waiting... (230/300 seconds)
+[0;34m[INFO][0m Waiting... (240/300 seconds)
+[0;34m[INFO][0m Waiting... (250/300 seconds)
+[0;34m[INFO][0m Waiting... (260/300 seconds)
+[0;34m[INFO][0m Waiting... (270/300 seconds)
+[0;34m[INFO][0m Waiting... (280/300 seconds)
+[0;34m[INFO][0m Waiting... (290/300 seconds)
+[0;34m[INFO][0m Waiting... (300/300 seconds)
+[0;32m[SUCCESS][0m cert-manager operator installed successfully
+[0;34m[INFO][0m Checking available storage classes...
+[0;34m[INFO][0m Available storage classes:
+[0;34m[INFO][0m   - gp2-csi
+[0;34m[INFO][0m   - gp3-csi (default)
+[0;32m[SUCCESS][0m Phase 2 completed successfully
+[0;32m[SUCCESS][0m Cluster Verification completed
+[0;32m[SUCCESS][0m Configuration saved to /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Starting Configuration Collection
+[0;35m[STEP][0m Phase 3: Configuration Collection
+[0;34m[INFO][0m Configuring storage...
+[0;34m[INFO][0m Available IBM Software Hub services:
+[0;34m[INFO][0m Select services to install (comma-separated):
+[0;34m[INFO][0m 1. watson-studio
+[0;34m[INFO][0m 2. watson-machine-learning
+[0;34m[INFO][0m 3. watson-discovery
+[0;34m[INFO][0m 4. cognos-analytics
+[0;34m[INFO][0m 5. datastage
+[0;34m[INFO][0m 6. data-virtualization
+[0;34m[INFO][0m 7. db2
+[0;34m[INFO][0m 8. db2-warehouse
+[0;34m[INFO][0m 9. openscale
+[0;34m[INFO][0m 10. watson-assistant
+[0;34m[INFO][0m 11. watsonx-ai
+[0;34m[INFO][0m 12. watsonx-data
+[0;34m[INFO][0m 13. watsonx-governance
+[0;34m[INFO][0m Selected services: watsonx-data
+[0;32m[SUCCESS][0m Configuration saved to /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;32m[SUCCESS][0m Phase 3 completed successfully
+[0;32m[SUCCESS][0m Configuration Collection completed
+[0;32m[SUCCESS][0m Configuration saved to /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Starting Cluster Preparation
+[0;35m[STEP][0m Phase 4: Cluster Preparation
+[0;34m[INFO][0m Updating global image pull secret...
+[0;32m[SUCCESS][0m Global image pull secret updated
+[0;34m[INFO][0m Installing IBM Operator Catalog...
+[0;34m[INFO][0m Waiting for IBM Operator Catalog to be ready...
+[0;34m[INFO][0m Installing IBM License Service...
+[0;34m[INFO][0m Installing scheduling service...
+[0;34m[INFO][0m Waiting for scheduling service operator to be ready...
+[0;34m[INFO][0m Waiting... (10/300 seconds)
+[0;34m[INFO][0m Waiting... (20/300 seconds)
+[0;34m[INFO][0m Waiting... (30/300 seconds)
+[0;34m[INFO][0m Waiting... (40/300 seconds)
+[0;34m[INFO][0m Waiting... (50/300 seconds)
+[0;34m[INFO][0m Waiting... (60/300 seconds)
+[0;34m[INFO][0m Waiting... (70/300 seconds)
+[0;34m[INFO][0m Waiting... (80/300 seconds)
+[0;34m[INFO][0m Waiting... (90/300 seconds)
+[0;34m[INFO][0m Waiting... (100/300 seconds)
+[0;34m[INFO][0m Waiting... (110/300 seconds)
+[0;34m[INFO][0m Waiting... (120/300 seconds)
+[0;34m[INFO][0m Waiting... (130/300 seconds)
+[0;34m[INFO][0m Waiting... (140/300 seconds)
+[0;34m[INFO][0m Waiting... (150/300 seconds)
+[0;34m[INFO][0m Waiting... (160/300 seconds)
+[0;34m[INFO][0m Waiting... (170/300 seconds)
+[0;34m[INFO][0m Waiting... (180/300 seconds)
+[0;34m[INFO][0m Waiting... (190/300 seconds)
+[0;34m[INFO][0m Waiting... (200/300 seconds)
+[0;34m[INFO][0m Waiting... (210/300 seconds)
+[0;34m[INFO][0m Waiting... (220/300 seconds)
+[0;34m[INFO][0m Waiting... (230/300 seconds)
+[0;34m[INFO][0m Waiting... (240/300 seconds)
+[0;34m[INFO][0m Waiting... (250/300 seconds)
+[0;34m[INFO][0m Waiting... (260/300 seconds)
+[0;34m[INFO][0m Waiting... (270/300 seconds)
+[0;34m[INFO][0m Waiting... (280/300 seconds)
+[0;34m[INFO][0m Waiting... (290/300 seconds)
+[0;34m[INFO][0m Waiting... (300/300 seconds)
+[1;33m[WARNING][0m Scheduling service installation timeout, but continuing...
+[0;32m[SUCCESS][0m Phase 4 completed successfully
+[0;32m[SUCCESS][0m Cluster Preparation completed
+[0;32m[SUCCESS][0m Configuration saved to /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Starting Instance Preparation
+[0;35m[STEP][0m Phase 5: Instance Preparation
+[0;34m[INFO][0m Setting up pull secrets in instance namespace...
+[0;34m[INFO][0m Cleaning up temporary files...
+[0;36m
+==================================================
+   IBM Software Hub Installation Script
+   Cluster Access Only Mode
+==================================================
+[0m
+[0;34m[INFO][0m Installation started at Thu Aug 21 22:51:13 EDT 2025
+[0;34m[INFO][0m Log file: /Users/glenio.borges/workspace/ibm-software-hub/ibm-software-hub-install.log
+[0;34m[INFO][0m Configuration loaded from /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Using existing configuration
+[0;34m[INFO][0m Starting Prerequisites Check
+[0;35m[STEP][0m Phase 1: Prerequisites Check
+[0;34m[INFO][0m Checking required tools...
+[0;34m[INFO][0m cpd-cli version: 14.2.0
+5.2.0
+[0;32m[SUCCESS][0m Phase 1 completed successfully
+[0;32m[SUCCESS][0m Prerequisites Check completed
+[0;32m[SUCCESS][0m Configuration saved to /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Starting Cluster Verification
+[0;35m[STEP][0m Phase 2: Cluster Verification
+[0;34m[INFO][0m Connected to cluster: itzocp-697000z586-acc-jxng6
+[0;34m[INFO][0m OpenShift version: 4.15.56
+[0;34m[INFO][0m Cluster platform: AWS
+[0;34m[INFO][0m Checking for cert-manager operator...
+[1;33m[WARNING][0m cert-manager operator not found
+[0;34m[INFO][0m Installing cert-manager operator...
+[0;34m[INFO][0m Waiting for cert-manager operator to be ready...
+[0;34m[INFO][0m Waiting... (10/300 seconds)
+[0;34m[INFO][0m Waiting... (20/300 seconds)
+[0;34m[INFO][0m Waiting... (30/300 seconds)
+[0;34m[INFO][0m Waiting... (40/300 seconds)
+[0;34m[INFO][0m Waiting... (50/300 seconds)
+[0;34m[INFO][0m Waiting... (60/300 seconds)
+[0;34m[INFO][0m Waiting... (70/300 seconds)
+[0;34m[INFO][0m Waiting... (80/300 seconds)
+[0;34m[INFO][0m Waiting... (90/300 seconds)
+[0;34m[INFO][0m Waiting... (100/300 seconds)
+[0;34m[INFO][0m Waiting... (110/300 seconds)
+[0;34m[INFO][0m Waiting... (120/300 seconds)
+[0;34m[INFO][0m Waiting... (130/300 seconds)
+[0;34m[INFO][0m Waiting... (140/300 seconds)
+[0;34m[INFO][0m Waiting... (150/300 seconds)
+[0;34m[INFO][0m Waiting... (160/300 seconds)
+[0;34m[INFO][0m Waiting... (170/300 seconds)
+[0;34m[INFO][0m Waiting... (180/300 seconds)
+[0;34m[INFO][0m Waiting... (190/300 seconds)
+[0;34m[INFO][0m Waiting... (200/300 seconds)
+[0;34m[INFO][0m Waiting... (210/300 seconds)
+[0;34m[INFO][0m Waiting... (220/300 seconds)
+[0;34m[INFO][0m Waiting... (230/300 seconds)
+[0;34m[INFO][0m Waiting... (240/300 seconds)
+[0;34m[INFO][0m Waiting... (250/300 seconds)
+[0;34m[INFO][0m Waiting... (260/300 seconds)
+[0;34m[INFO][0m Waiting... (270/300 seconds)
+[0;34m[INFO][0m Waiting... (280/300 seconds)
+[0;34m[INFO][0m Waiting... (290/300 seconds)
+[0;34m[INFO][0m Waiting... (300/300 seconds)
+[0;32m[SUCCESS][0m cert-manager operator installed successfully
+[0;34m[INFO][0m Checking available storage classes...
+[0;34m[INFO][0m Available storage classes:
+[0;34m[INFO][0m   - gp2-csi
+[0;34m[INFO][0m   - gp3-csi (default)
+[0;32m[SUCCESS][0m Phase 2 completed successfully
+[0;32m[SUCCESS][0m Cluster Verification completed
+[0;32m[SUCCESS][0m Configuration saved to /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[1;33m[WARNING][0m Please answer yes (y) or no (n)
+[0;34m[INFO][0m Starting Configuration Collection
+[0;35m[STEP][0m Phase 3: Configuration Collection
+[0;34m[INFO][0m Configuring storage...
+[0;34m[INFO][0m Available IBM Software Hub services:
+[0;34m[INFO][0m Select services to install (comma-separated):
+[0;34m[INFO][0m 1. watson-studio
+[0;34m[INFO][0m 2. watson-machine-learning
+[0;34m[INFO][0m 3. watson-discovery
+[0;34m[INFO][0m 4. cognos-analytics
+[0;34m[INFO][0m 5. datastage
+[0;34m[INFO][0m 6. data-virtualization
+[0;34m[INFO][0m 7. db2
+[0;34m[INFO][0m 8. db2-warehouse
+[0;34m[INFO][0m 9. openscale
+[0;34m[INFO][0m 10. watson-assistant
+[0;34m[INFO][0m 11. watsonx-ai
+[0;34m[INFO][0m 12. watsonx-data
+[0;34m[INFO][0m 13. watsonx-governance
+[0;34m[INFO][0m Selected services: watsonx-data
+[0;32m[SUCCESS][0m Configuration saved to /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;32m[SUCCESS][0m Phase 3 completed successfully
+[0;32m[SUCCESS][0m Configuration Collection completed
+[0;32m[SUCCESS][0m Configuration saved to /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Starting Cluster Preparation
+[0;35m[STEP][0m Phase 4: Cluster Preparation
+[0;34m[INFO][0m Updating global image pull secret...
+[0;32m[SUCCESS][0m Global image pull secret updated
+[0;34m[INFO][0m Installing IBM Operator Catalog...
+[0;34m[INFO][0m Waiting for IBM Operator Catalog to be ready...
+[0;34m[INFO][0m Installing IBM License Service...
+[0;34m[INFO][0m Installing scheduling service...
+[0;34m[INFO][0m Waiting for scheduling service operator to be ready...
+[0;34m[INFO][0m Waiting... (10/300 seconds)
+[0;34m[INFO][0m Waiting... (20/300 seconds)
+[0;34m[INFO][0m Waiting... (30/300 seconds)
+[0;34m[INFO][0m Waiting... (40/300 seconds)
+[0;34m[INFO][0m Waiting... (50/300 seconds)
+[0;34m[INFO][0m Waiting... (60/300 seconds)
+[0;34m[INFO][0m Waiting... (70/300 seconds)
+[0;34m[INFO][0m Waiting... (80/300 seconds)
+[0;34m[INFO][0m Waiting... (90/300 seconds)
+[0;34m[INFO][0m Waiting... (100/300 seconds)
+[0;34m[INFO][0m Waiting... (110/300 seconds)
+[0;34m[INFO][0m Waiting... (120/300 seconds)
+[0;34m[INFO][0m Waiting... (130/300 seconds)
+[0;34m[INFO][0m Waiting... (140/300 seconds)
+[0;34m[INFO][0m Waiting... (150/300 seconds)
+[0;34m[INFO][0m Waiting... (160/300 seconds)
+[0;34m[INFO][0m Waiting... (170/300 seconds)
+[0;34m[INFO][0m Waiting... (180/300 seconds)
+[0;34m[INFO][0m Waiting... (190/300 seconds)
+[0;34m[INFO][0m Waiting... (200/300 seconds)
+[0;34m[INFO][0m Waiting... (210/300 seconds)
+[0;34m[INFO][0m Waiting... (220/300 seconds)
+[0;34m[INFO][0m Waiting... (230/300 seconds)
+[0;34m[INFO][0m Waiting... (240/300 seconds)
+[0;34m[INFO][0m Waiting... (250/300 seconds)
+[0;34m[INFO][0m Waiting... (260/300 seconds)
+[0;34m[INFO][0m Waiting... (270/300 seconds)
+[0;34m[INFO][0m Waiting... (280/300 seconds)
+[0;34m[INFO][0m Waiting... (290/300 seconds)
+[0;34m[INFO][0m Waiting... (300/300 seconds)
+[1;33m[WARNING][0m Scheduling service installation timeout, but continuing...
+[0;32m[SUCCESS][0m Phase 4 completed successfully
+[0;32m[SUCCESS][0m Cluster Preparation completed
+[0;32m[SUCCESS][0m Configuration saved to /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Starting Instance Preparation
+[0;35m[STEP][0m Phase 5: Instance Preparation
+[0;34m[INFO][0m Setting up pull secrets in instance namespace...
+[0;34m[INFO][0m Pull secret already exists, updating it...
+[0;34m[INFO][0m Creating service accounts and permissions...
+[0;34m[INFO][0m Service account cpd-editor-sa already exists
+[0;34m[INFO][0m Role binding cpd-editor-rolebinding already exists
+[0;32m[SUCCESS][0m Phase 5 completed successfully
+[0;32m[SUCCESS][0m Instance Preparation completed
+[0;32m[SUCCESS][0m Configuration saved to /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Starting Software Hub Installation
+[0;35m[STEP][0m Phase 6: Software Hub Installation
+[0;34m[INFO][0m Installing IBM Software Hub operators...
+[0;34m[INFO][0m Installing foundational services...
+[0;34m[INFO][0m Cleaning up temporary files...
+[0;34m[INFO][0m === IBM Software Hub Status ===
+[0;34m[INFO][0m Control Plane Status:
+[1;33m[WARNING][0m Control plane not found
+[0;34m[INFO][0m 
+[0;34m[INFO][0m Pods Status:
+[0;34m[INFO][0m 
+[0;34m[INFO][0m Services Status:
+[0;34m[INFO][0m 
+[0;34m[INFO][0m Routes:
+[0;34m[INFO][0m 
+[0;34m[INFO][0m Storage:
+[0;34m[INFO][0m Cleaning up temporary files...
+[0;36m
+==================================================
+   IBM Software Hub Installation Script
+   Cluster Access Only Mode
+==================================================
+[0m
+[0;34m[INFO][0m Installation started at Thu Aug 21 23:08:18 EDT 2025
+[0;34m[INFO][0m Log file: /Users/glenio.borges/workspace/ibm-software-hub/ibm-software-hub-install.log
+[0;34m[INFO][0m Configuration loaded from /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;31m[ERROR][0m Installation interrupted
+[0;34m[INFO][0m Cleaning up temporary files...
+[0;31m[ERROR][0m Unknown command: delete
+[0;34m[INFO][0m Cleaning up temporary files...
+[0;34m[INFO][0m Cleaning up temporary files...
+[1;33m[WARNING][0m This will remove all IBM Software Hub components from the cluster
+[0;34m[INFO][0m Cleaning up IBM Software Hub installation...
+[0;32m[SUCCESS][0m Cleanup completed
+[0;34m[INFO][0m Cleaning up temporary files...
+[0;36m
+==================================================
+   IBM Software Hub Installation Script
+   Cluster Access Only Mode
+==================================================
+[0m
+[0;34m[INFO][0m Installation started at Thu Aug 21 23:11:19 EDT 2025
+[0;34m[INFO][0m Log file: /Users/glenio.borges/workspace/ibm-software-hub/ibm-software-hub-install.log
+[0;34m[INFO][0m Configuration loaded from /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Using existing configuration
+[0;34m[INFO][0m Available phases:
+[0;34m[INFO][0m 1. Prerequisites Check
+[0;34m[INFO][0m 2. Cluster Verification
+[0;34m[INFO][0m 3. Configuration Collection
+[0;34m[INFO][0m 4. Cluster Preparation
+[0;34m[INFO][0m 5. Instance Preparation
+[0;34m[INFO][0m 6. Software Hub Installation
+[0;34m[INFO][0m 7. Control Plane Setup
+[0;34m[INFO][0m 8. Services Installation
+[0;34m[INFO][0m 9. Post-Installation Tasks
+[0;34m[INFO][0m Starting Software Hub Installation
+[0;35m[STEP][0m Phase 6: Software Hub Installation
+[0;34m[INFO][0m Installing IBM Software Hub operators...
+[0;34m[INFO][0m Installing foundational services...
+[0;34m[INFO][0m Cleaning up temporary files...
+[0;36m
+==================================================
+   IBM Software Hub Installation Script
+   Cluster Access Only Mode
+==================================================
+[0m
+[0;34m[INFO][0m Installation started at Thu Aug 21 23:11:46 EDT 2025
+[0;34m[INFO][0m Log file: /Users/glenio.borges/workspace/ibm-software-hub/ibm-software-hub-install.log
+[0;34m[INFO][0m Configuration loaded from /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Using existing configuration
+[0;34m[INFO][0m Starting Prerequisites Check
+[0;35m[STEP][0m Phase 1: Prerequisites Check
+[0;34m[INFO][0m Checking required tools...
+[0;34m[INFO][0m cpd-cli version: 14.2.0
+5.2.0
+[0;32m[SUCCESS][0m Phase 1 completed successfully
+[0;32m[SUCCESS][0m Prerequisites Check completed
+[0;32m[SUCCESS][0m Configuration saved to /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Starting Cluster Verification
+[0;35m[STEP][0m Phase 2: Cluster Verification
+[0;34m[INFO][0m Connected to cluster: itzocp-697000z586-acc-jxng6
+[0;34m[INFO][0m OpenShift version: 4.15.56
+[0;34m[INFO][0m Cluster platform: AWS
+[0;34m[INFO][0m Checking for cert-manager operator...
+[1;33m[WARNING][0m cert-manager operator not found
+[0;34m[INFO][0m Installing cert-manager operator...
+[0;34m[INFO][0m Waiting for cert-manager operator to be ready...
+[0;34m[INFO][0m Waiting... (10/300 seconds)
+[0;34m[INFO][0m Waiting... (20/300 seconds)
+[0;34m[INFO][0m Waiting... (30/300 seconds)
+[0;34m[INFO][0m Waiting... (40/300 seconds)
+[0;34m[INFO][0m Waiting... (50/300 seconds)
+[0;34m[INFO][0m Waiting... (60/300 seconds)
+[0;34m[INFO][0m Waiting... (70/300 seconds)
+[0;34m[INFO][0m Waiting... (80/300 seconds)
+[0;34m[INFO][0m Waiting... (90/300 seconds)
+[0;34m[INFO][0m Waiting... (100/300 seconds)
+[0;34m[INFO][0m Waiting... (110/300 seconds)
+[0;34m[INFO][0m Waiting... (120/300 seconds)
+[0;34m[INFO][0m Waiting... (130/300 seconds)
+[0;34m[INFO][0m Waiting... (140/300 seconds)
+[0;34m[INFO][0m Waiting... (150/300 seconds)
+[0;34m[INFO][0m Waiting... (160/300 seconds)
+[0;34m[INFO][0m Waiting... (170/300 seconds)
+[0;34m[INFO][0m Waiting... (180/300 seconds)
+[0;34m[INFO][0m Waiting... (190/300 seconds)
+[0;34m[INFO][0m Waiting... (200/300 seconds)
+[0;34m[INFO][0m Waiting... (210/300 seconds)
+[0;34m[INFO][0m Waiting... (220/300 seconds)
+[0;34m[INFO][0m Waiting... (230/300 seconds)
+[0;34m[INFO][0m Waiting... (240/300 seconds)
+[0;34m[INFO][0m Waiting... (250/300 seconds)
+[0;34m[INFO][0m Waiting... (260/300 seconds)
+[0;34m[INFO][0m Waiting... (270/300 seconds)
+[0;34m[INFO][0m Waiting... (280/300 seconds)
+[0;34m[INFO][0m Waiting... (290/300 seconds)
+[0;34m[INFO][0m Waiting... (300/300 seconds)
+[0;32m[SUCCESS][0m cert-manager operator installed successfully
+[0;34m[INFO][0m Checking available storage classes...
+[0;34m[INFO][0m Available storage classes:
+[0;34m[INFO][0m   - gp2-csi
+[0;34m[INFO][0m   - gp3-csi (default)
+[0;32m[SUCCESS][0m Phase 2 completed successfully
+[0;32m[SUCCESS][0m Cluster Verification completed
+[0;32m[SUCCESS][0m Configuration saved to /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Starting Configuration Collection
+[0;35m[STEP][0m Phase 3: Configuration Collection
+[0;34m[INFO][0m Configuring storage...
+[0;34m[INFO][0m Available IBM Software Hub services:
+[0;34m[INFO][0m Select services to install (comma-separated):
+[0;34m[INFO][0m 1. watson-studio
+[0;34m[INFO][0m 2. watson-machine-learning
+[0;34m[INFO][0m 3. watson-discovery
+[0;34m[INFO][0m 4. cognos-analytics
+[0;34m[INFO][0m 5. datastage
+[0;34m[INFO][0m 6. data-virtualization
+[0;34m[INFO][0m 7. db2
+[0;34m[INFO][0m 8. db2-warehouse
+[0;34m[INFO][0m 9. openscale
+[0;34m[INFO][0m 10. watson-assistant
+[0;34m[INFO][0m 11. watsonx-ai
+[0;34m[INFO][0m 12. watsonx-data
+[0;34m[INFO][0m 13. watsonx-governance
+[0;34m[INFO][0m Selected services: watsonx-data
+[0;32m[SUCCESS][0m Configuration saved to /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;32m[SUCCESS][0m Phase 3 completed successfully
+[0;32m[SUCCESS][0m Configuration Collection completed
+[0;32m[SUCCESS][0m Configuration saved to /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Starting Cluster Preparation
+[0;35m[STEP][0m Phase 4: Cluster Preparation
+[0;34m[INFO][0m Updating global image pull secret...
+[0;32m[SUCCESS][0m Global image pull secret updated
+[0;34m[INFO][0m Creating operators namespace: cpd-operators
+[0;34m[INFO][0m Installing IBM Operator Catalog...
+[0;34m[INFO][0m Waiting for IBM Operator Catalog to be ready...
+[0;34m[INFO][0m Installing IBM License Service...
+[0;34m[INFO][0m Installing scheduling service...
+[0;34m[INFO][0m Creating ibm-cpd-scheduler namespace...
+[0;34m[INFO][0m Waiting for namespace to be ready...
+[0;34m[INFO][0m Waiting for scheduling service operator to be ready...
+[0;34m[INFO][0m Waiting... (10/300 seconds)
+[0;34m[INFO][0m Waiting... (20/300 seconds)
+[0;34m[INFO][0m Waiting... (30/300 seconds)
+[0;34m[INFO][0m Waiting... (40/300 seconds)
+[0;34m[INFO][0m Waiting... (50/300 seconds)
+[0;34m[INFO][0m Waiting... (60/300 seconds)
+[0;34m[INFO][0m Waiting... (70/300 seconds)
+[0;34m[INFO][0m Waiting... (80/300 seconds)
+[0;34m[INFO][0m Waiting... (90/300 seconds)
+[0;34m[INFO][0m Waiting... (100/300 seconds)
+[0;34m[INFO][0m Waiting... (110/300 seconds)
+[0;34m[INFO][0m Waiting... (120/300 seconds)
+[0;34m[INFO][0m Waiting... (130/300 seconds)
+[0;34m[INFO][0m Waiting... (140/300 seconds)
+[0;34m[INFO][0m Waiting... (150/300 seconds)
+[0;34m[INFO][0m Waiting... (160/300 seconds)
+[0;34m[INFO][0m Waiting... (170/300 seconds)
+[0;34m[INFO][0m Waiting... (180/300 seconds)
+[0;34m[INFO][0m Waiting... (190/300 seconds)
+[0;34m[INFO][0m Waiting... (200/300 seconds)
+[0;34m[INFO][0m Waiting... (210/300 seconds)
+[0;34m[INFO][0m Waiting... (220/300 seconds)
+[0;34m[INFO][0m Waiting... (230/300 seconds)
+[0;34m[INFO][0m Waiting... (240/300 seconds)
+[0;34m[INFO][0m Waiting... (250/300 seconds)
+[0;34m[INFO][0m Waiting... (260/300 seconds)
+[0;34m[INFO][0m Waiting... (270/300 seconds)
+[0;34m[INFO][0m Waiting... (280/300 seconds)
+[0;34m[INFO][0m Waiting... (290/300 seconds)
+[0;34m[INFO][0m Waiting... (300/300 seconds)
+[1;33m[WARNING][0m Scheduling service installation timeout, but continuing...
+[0;32m[SUCCESS][0m Phase 4 completed successfully
+[0;32m[SUCCESS][0m Cluster Preparation completed
+[0;32m[SUCCESS][0m Configuration saved to /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Starting Instance Preparation
+[0;35m[STEP][0m Phase 5: Instance Preparation
+[0;34m[INFO][0m Creating instance namespace: cpd-instance
+[0;34m[INFO][0m Setting up pull secrets in instance namespace...
+[0;34m[INFO][0m Creating service accounts and permissions...
+[0;32m[SUCCESS][0m Phase 5 completed successfully
+[0;32m[SUCCESS][0m Instance Preparation completed
+[0;32m[SUCCESS][0m Configuration saved to /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Starting Software Hub Installation
+[0;35m[STEP][0m Phase 6: Software Hub Installation
+[0;34m[INFO][0m Installing IBM Software Hub operators...
+[0;34m[INFO][0m Installing foundational services...
+[0;34m[INFO][0m Cleaning up temporary files...
+[0;36m
+==================================================
+   IBM Software Hub Installation Script
+   Cluster Access Only Mode
+==================================================
+[0m
+[0;34m[INFO][0m Installation started at Thu Aug 21 23:30:28 EDT 2025
+[0;34m[INFO][0m Log file: /Users/glenio.borges/workspace/ibm-software-hub/ibm-software-hub-install.log
+[0;34m[INFO][0m Configuration loaded from /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;31m[ERROR][0m Installation interrupted
+[0;34m[INFO][0m Cleaning up temporary files...
+[0;36m
+==================================================
+   IBM Software Hub Installation Script
+   Cluster Access Only Mode
+==================================================
+[0m
+[0;34m[INFO][0m Installation started at Thu Aug 21 23:38:40 EDT 2025
+[0;34m[INFO][0m Log file: /Users/glenio.borges/workspace/ibm-software-hub/ibm-software-hub-install.log
+[0;34m[INFO][0m Configuration loaded from /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Using existing configuration
+[0;34m[INFO][0m Available phases:
+[0;34m[INFO][0m 1. Prerequisites Check
+[0;34m[INFO][0m 2. Cluster Verification
+[0;34m[INFO][0m 3. Configuration Collection
+[0;34m[INFO][0m 4. Cluster Preparation
+[0;34m[INFO][0m 5. Instance Preparation
+[0;34m[INFO][0m 6. Software Hub Installation
+[0;34m[INFO][0m 7. Control Plane Setup
+[0;34m[INFO][0m 8. Services Installation
+[0;34m[INFO][0m 9. Post-Installation Tasks
+[0;34m[INFO][0m Starting Software Hub Installation
+[0;35m[STEP][0m Phase 6: Software Hub Installation
+[0;34m[INFO][0m Installing IBM Software Hub operators...
+[0;34m[INFO][0m Installing foundational services...
+[1;33m[WARNING][0m ibm-common-services namespace is stuck terminating, using alternative name
+[0;34m[INFO][0m Creating ibm-common-services-v2 namespace...
+[0;34m[INFO][0m Waiting for namespace to be ready...
+[0;34m[INFO][0m Waiting for foundational services to be ready...
+[0;34m[INFO][0m Waiting... (15/600 seconds)
+[0;34m[INFO][0m Waiting... (30/600 seconds)
+[0;34m[INFO][0m Waiting... (45/600 seconds)
+[0;32m[SUCCESS][0m Foundational services installed successfully in ibm-common-services-v2
+[0;34m[INFO][0m Installing IBM Software Hub operator...
+[0;34m[INFO][0m Waiting for IBM Software Hub operator to be ready...
+[0;34m[INFO][0m Waiting... (15/600 seconds)
+[0;34m[INFO][0m Waiting... (30/600 seconds)
+[0;34m[INFO][0m Waiting... (45/600 seconds)
+[0;34m[INFO][0m Waiting... (60/600 seconds)
+[0;34m[INFO][0m Waiting... (75/600 seconds)
+[0;34m[INFO][0m Waiting... (90/600 seconds)
+[0;34m[INFO][0m Waiting... (105/600 seconds)
+[0;34m[INFO][0m Waiting... (120/600 seconds)
+[0;34m[INFO][0m Waiting... (135/600 seconds)
+[0;34m[INFO][0m Waiting... (150/600 seconds)
+[0;34m[INFO][0m Waiting... (165/600 seconds)
+[0;34m[INFO][0m Waiting... (180/600 seconds)
+[0;34m[INFO][0m Waiting... (195/600 seconds)
+[0;34m[INFO][0m Waiting... (210/600 seconds)
+[0;34m[INFO][0m Waiting... (225/600 seconds)
+[0;34m[INFO][0m Waiting... (240/600 seconds)
+[0;34m[INFO][0m Waiting... (255/600 seconds)
+[0;34m[INFO][0m Waiting... (270/600 seconds)
+[0;34m[INFO][0m Waiting... (285/600 seconds)
+[0;34m[INFO][0m Waiting... (300/600 seconds)
+[0;34m[INFO][0m Waiting... (315/600 seconds)
+[0;34m[INFO][0m Waiting... (330/600 seconds)
+[0;34m[INFO][0m Waiting... (345/600 seconds)
+[0;34m[INFO][0m Waiting... (360/600 seconds)
+[0;34m[INFO][0m Waiting... (375/600 seconds)
+[0;34m[INFO][0m Waiting... (390/600 seconds)
+[0;34m[INFO][0m Waiting... (405/600 seconds)
+[0;34m[INFO][0m Waiting... (420/600 seconds)
+[0;34m[INFO][0m Waiting... (435/600 seconds)
+[0;34m[INFO][0m Waiting... (450/600 seconds)
+[0;34m[INFO][0m Waiting... (465/600 seconds)
+[0;34m[INFO][0m Waiting... (480/600 seconds)
+[0;34m[INFO][0m Waiting... (495/600 seconds)
+[0;34m[INFO][0m Waiting... (510/600 seconds)
+[0;34m[INFO][0m Waiting... (525/600 seconds)
+[0;34m[INFO][0m Waiting... (540/600 seconds)
+[0;34m[INFO][0m Waiting... (555/600 seconds)
+[0;34m[INFO][0m Waiting... (570/600 seconds)
+[0;34m[INFO][0m Waiting... (585/600 seconds)
+[0;34m[INFO][0m Waiting... (600/600 seconds)
+[0;31m[ERROR][0m IBM Software Hub operator installation timeout
+[0;34m[INFO][0m Cleaning up temporary files...
+[0;36m
+==================================================
+   IBM Software Hub Installation Script
+   Cluster Access Only Mode
+==================================================
+[0m
+[0;34m[INFO][0m Installation started at Thu Aug 21 23:53:39 EDT 2025
+[0;34m[INFO][0m Log file: /Users/glenio.borges/workspace/ibm-software-hub/ibm-software-hub-install.log
+[0;34m[INFO][0m Configuration loaded from /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Using existing configuration
+[0;34m[INFO][0m Available phases:
+[0;34m[INFO][0m 1. Prerequisites Check
+[0;34m[INFO][0m 2. Cluster Verification
+[0;34m[INFO][0m 3. Configuration Collection
+[0;34m[INFO][0m 4. Cluster Preparation
+[0;34m[INFO][0m 5. Instance Preparation
+[0;34m[INFO][0m 6. Software Hub Installation
+[0;34m[INFO][0m 7. Control Plane Setup
+[0;34m[INFO][0m 8. Services Installation
+[0;34m[INFO][0m 9. Post-Installation Tasks
+[0;34m[INFO][0m Starting Software Hub Installation
+[0;35m[STEP][0m Phase 6: Software Hub Installation
+[0;34m[INFO][0m Installing IBM Software Hub operators...
+[0;34m[INFO][0m Installing foundational services...
+[1;33m[WARNING][0m ibm-common-services namespace is stuck terminating, using alternative name
+[0;34m[INFO][0m Waiting for foundational services to be ready...
+[0;34m[INFO][0m Waiting... (15/600 seconds)
+[0;34m[INFO][0m Waiting... (30/600 seconds)
+[0;34m[INFO][0m Waiting... (45/600 seconds)
+[0;34m[INFO][0m Waiting... (60/600 seconds)
+[0;34m[INFO][0m Waiting... (75/600 seconds)
+[0;34m[INFO][0m Waiting... (90/600 seconds)
+[0;34m[INFO][0m Waiting... (105/600 seconds)
+[0;34m[INFO][0m Waiting... (120/600 seconds)
+[0;34m[INFO][0m Waiting... (135/600 seconds)
+[0;34m[INFO][0m Waiting... (150/600 seconds)
+[0;34m[INFO][0m Waiting... (165/600 seconds)
+[0;34m[INFO][0m Waiting... (180/600 seconds)
+[0;34m[INFO][0m Waiting... (195/600 seconds)
+[0;34m[INFO][0m Waiting... (210/600 seconds)
+[0;34m[INFO][0m Waiting... (225/600 seconds)
+[0;34m[INFO][0m Waiting... (240/600 seconds)
+[0;34m[INFO][0m Waiting... (255/600 seconds)
+[0;34m[INFO][0m Waiting... (270/600 seconds)
+[0;34m[INFO][0m Waiting... (285/600 seconds)
+[0;32m[SUCCESS][0m Foundational services installed successfully in ibm-common-services-v2
+[0;34m[INFO][0m Installing IBM Software Hub operator...
+[0;34m[INFO][0m Waiting for subscription to be processed...
+[0;34m[INFO][0m Subscription status: 
+[0;34m[INFO][0m Waiting for ClusterServiceVersion to be created...
+[0;34m[INFO][0m Waiting for CSV... (10/300 seconds)
+[0;34m[INFO][0m Waiting for CSV... (20/300 seconds)
+[0;34m[INFO][0m Waiting for CSV... (30/300 seconds)
+[0;34m[INFO][0m CSV found, checking pod status...
+[0;34m[INFO][0m Waiting for IBM Software Hub operator pods to be ready...
+[0;34m[INFO][0m Waiting... (15/600 seconds)
+[0;34m[INFO][0m Waiting... (30/600 seconds)
+[0;34m[INFO][0m Waiting... (45/600 seconds)
+[0;34m[INFO][0m Waiting... (60/600 seconds)
+[0;34m[INFO][0m Current pods in cpd-operators:
+[0;34m[INFO][0m Waiting... (75/600 seconds)
+[0;34m[INFO][0m Waiting... (90/600 seconds)
+[0;34m[INFO][0m Waiting... (105/600 seconds)
+[0;34m[INFO][0m Waiting... (120/600 seconds)
+[0;34m[INFO][0m Current pods in cpd-operators:
+[0;34m[INFO][0m Waiting... (135/600 seconds)
+[0;34m[INFO][0m Waiting... (150/600 seconds)
+[0;34m[INFO][0m Waiting... (165/600 seconds)
+[0;31m[ERROR][0m Installation interrupted
+[0;34m[INFO][0m Cleaning up temporary files...
+[0;36m
+==================================================
+   IBM Software Hub Installation Script
+   Cluster Access Only Mode
+==================================================
+[0m
+[0;34m[INFO][0m Installation started at Fri Aug 22 00:03:35 EDT 2025
+[0;34m[INFO][0m Log file: /Users/glenio.borges/workspace/ibm-software-hub/ibm-software-hub-install.log
+[0;34m[INFO][0m Configuration loaded from /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Using existing configuration
+[0;34m[INFO][0m Available phases:
+[0;34m[INFO][0m 1. Prerequisites Check
+[0;34m[INFO][0m 2. Cluster Verification
+[0;34m[INFO][0m 3. Configuration Collection
+[0;34m[INFO][0m 4. Cluster Preparation
+[0;34m[INFO][0m 5. Instance Preparation
+[0;34m[INFO][0m 6. Software Hub Installation
+[0;34m[INFO][0m 7. Control Plane Setup
+[0;34m[INFO][0m 8. Services Installation
+[0;34m[INFO][0m 9. Post-Installation Tasks
+[0;34m[INFO][0m Starting Software Hub Installation
+[0;35m[STEP][0m Phase 6: Software Hub Installation
+[0;34m[INFO][0m Installing IBM Software Hub operators...
+[0;34m[INFO][0m Installing foundational services...
+[1;33m[WARNING][0m ibm-common-services namespace is stuck terminating, using alternative name
+[0;34m[INFO][0m Waiting for foundational services to be ready...
+[0;34m[INFO][0m Waiting... (15/600 seconds)
+[0;34m[INFO][0m Waiting... (30/600 seconds)
+[0;32m[SUCCESS][0m Foundational services installed successfully in ibm-common-services-v2
+[0;34m[INFO][0m Installing IBM Software Hub operator...
+[0;34m[INFO][0m Waiting for subscription to be processed...
+[0;34m[INFO][0m Subscription status: 
+[0;34m[INFO][0m Waiting for ClusterServiceVersion to be created...
+[0;34m[INFO][0m CSV found, checking pod status...
+[0;34m[INFO][0m Waiting for IBM Software Hub operator pods to be ready...
+[0;34m[INFO][0m Waiting... (15/600 seconds)
+[0;34m[INFO][0m Waiting... (30/600 seconds)
+[0;34m[INFO][0m Waiting... (45/600 seconds)
+[0;34m[INFO][0m Waiting... (60/600 seconds)
+[0;34m[INFO][0m Current pods in cpd-operators:
+[0;34m[INFO][0m Waiting... (75/600 seconds)
+[0;31m[ERROR][0m Installation interrupted
+[0;34m[INFO][0m Cleaning up temporary files...
+[0;36m
+==================================================
+   IBM Software Hub Installation Script
+   Cluster Access Only Mode
+==================================================
+[0m
+[0;34m[INFO][0m Installation started at Fri Aug 22 00:09:17 EDT 2025
+[0;34m[INFO][0m Log file: /Users/glenio.borges/workspace/ibm-software-hub/ibm-software-hub-install.log
+[0;34m[INFO][0m Configuration loaded from /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Using existing configuration
+[0;34m[INFO][0m Available phases:
+[0;34m[INFO][0m 1. Prerequisites Check
+[0;34m[INFO][0m 2. Cluster Verification
+[0;34m[INFO][0m 3. Configuration Collection
+[0;34m[INFO][0m 4. Cluster Preparation
+[0;34m[INFO][0m 5. Instance Preparation
+[0;34m[INFO][0m 6. Software Hub Installation
+[0;34m[INFO][0m 7. Control Plane Setup
+[0;34m[INFO][0m 8. Services Installation
+[0;34m[INFO][0m 9. Post-Installation Tasks
+[0;34m[INFO][0m Starting Software Hub Installation
+[0;35m[STEP][0m Phase 6: Software Hub Installation
+[0;34m[INFO][0m Installing IBM Software Hub operators...
+[0;34m[INFO][0m Installing foundational services...
+[1;33m[WARNING][0m ibm-common-services namespace is stuck terminating, using alternative name
+[0;34m[INFO][0m Waiting for foundational services to be ready...
+[0;34m[INFO][0m Waiting... (15/600 seconds)
+[0;34m[INFO][0m Waiting... (30/600 seconds)
+[0;34m[INFO][0m Waiting... (45/600 seconds)
+[0;32m[SUCCESS][0m Foundational services installed successfully in ibm-common-services-v2
+[0;34m[INFO][0m Installing IBM Software Hub operator...
+[0;34m[INFO][0m Creating namespace-scope ConfigMap...
+[0;34m[INFO][0m Setting up pull secrets in operators namespace...
+[1;33m[WARNING][0m Failed to create pull secret in operators namespace
+[0;34m[INFO][0m Waiting for subscription to be processed...
+[0;34m[INFO][0m Subscription status: 
+[0;34m[INFO][0m Waiting for ClusterServiceVersion to be created...
+[0;34m[INFO][0m Waiting for CSV... (10/300 seconds)
+[0;34m[INFO][0m CSV found, checking pod status...
+[0;34m[INFO][0m Waiting for IBM Software Hub operator pods to be ready...
+[0;32m[SUCCESS][0m IBM Software Hub operator installed successfully (1 pods running)
+[0;34m[INFO][0m Installing IBM Software Hub control plane...
+[0;34m[INFO][0m Waiting for IBM Software Hub control plane to be ready...
+[0;34m[INFO][0m This may take 20-30 minutes...
+[0;34m[INFO][0m Status:  - Waiting... (30/1800 seconds)
+[0;34m[INFO][0m Status: InProgress - Waiting... (60/1800 seconds)
+[0;34m[INFO][0m Status: InProgress - Waiting... (90/1800 seconds)
+[0;34m[INFO][0m Status: InProgress - Waiting... (120/1800 seconds)
+[0;34m[INFO][0m Status: InProgress - Waiting... (150/1800 seconds)
+[0;34m[INFO][0m Status: InProgress - Waiting... (180/1800 seconds)
+[0;34m[INFO][0m Status: InProgress - Waiting... (210/1800 seconds)
+[0;34m[INFO][0m Status: InProgress - Waiting... (240/1800 seconds)
+[0;34m[INFO][0m Status: InProgress - Waiting... (270/1800 seconds)
+[0;34m[INFO][0m Status: InProgress - Waiting... (300/1800 seconds)
+[0;34m[INFO][0m Status: InProgress - Waiting... (330/1800 seconds)
+[0;34m[INFO][0m Status: InProgress - Waiting... (360/1800 seconds)
+[0;34m[INFO][0m Status: InProgress - Waiting... (390/1800 seconds)
+[0;34m[INFO][0m Status: InProgress - Waiting... (420/1800 seconds)
+[0;34m[INFO][0m Status: InProgress - Waiting... (450/1800 seconds)
+[0;34m[INFO][0m Status: InProgress - Waiting... (480/1800 seconds)
+[0;34m[INFO][0m Status: InProgress - Waiting... (510/1800 seconds)
+[0;34m[INFO][0m Status: InProgress - Waiting... (540/1800 seconds)
+[0;34m[INFO][0m Status: InProgress - Waiting... (570/1800 seconds)
+[0;34m[INFO][0m Status: InProgress - Waiting... (600/1800 seconds)
+[0;34m[INFO][0m Status: InProgress - Waiting... (630/1800 seconds)
+[0;34m[INFO][0m Status: InProgress - Waiting... (660/1800 seconds)
+[0;34m[INFO][0m Status: InProgress - Waiting... (690/1800 seconds)
+[0;36m
+==================================================
+   IBM Software Hub Installation Script
+   Cluster Access Only Mode
+==================================================
+[0m
+[0;34m[INFO][0m Installation started at Fri Aug 22 00:24:00 EDT 2025
+[0;34m[INFO][0m Log file: /Users/glenio.borges/workspace/ibm-software-hub/ibm-software-hub-install.log
+[0;34m[INFO][0m Configuration loaded from /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Using existing configuration
+[0;34m[INFO][0m Status: InProgress - Waiting... (720/1800 seconds)
+[0;34m[INFO][0m Available phases:
+[0;34m[INFO][0m 1. Prerequisites Check
+[0;34m[INFO][0m 2. Cluster Verification
+[0;34m[INFO][0m 3. Configuration Collection
+[0;34m[INFO][0m 4. Cluster Preparation
+[0;34m[INFO][0m 5. Instance Preparation
+[0;34m[INFO][0m 6. Software Hub Installation
+[0;34m[INFO][0m 7. Control Plane Setup
+[0;34m[INFO][0m 8. Services Installation
+[0;34m[INFO][0m 9. Post-Installation Tasks
+[0;31m[ERROR][0m Installation interrupted
+[0;34m[INFO][0m Cleaning up temporary files...
+[0;36m
+==================================================
+   IBM Software Hub Installation Script
+   Cluster Access Only Mode
+==================================================
+[0m
+[0;34m[INFO][0m Installation started at Fri Aug 22 00:24:19 EDT 2025
+[0;34m[INFO][0m Log file: /Users/glenio.borges/workspace/ibm-software-hub/ibm-software-hub-install.log
+[0;34m[INFO][0m Configuration loaded from /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;31m[ERROR][0m Installation interrupted
+[0;34m[INFO][0m Cleaning up temporary files...
+[0;34m[INFO][0m Starting Software Hub Installation
+[0;35m[STEP][0m Phase 6: Software Hub Installation
+[0;34m[INFO][0m Installing IBM Software Hub operators...
+[0;34m[INFO][0m Installing foundational services...
+[1;33m[WARNING][0m ibm-common-services namespace is stuck terminating, using alternative name
+[0;34m[INFO][0m Creating ibm-common-services-v2 namespace...
+[0;34m[INFO][0m Waiting for namespace to be ready...
+[0;34m[INFO][0m Waiting for foundational services to be ready...
+[0;34m[INFO][0m Waiting... (15/600 seconds)
+[0;32m[SUCCESS][0m Foundational services installed successfully in ibm-common-services-v2
+[0;34m[INFO][0m Creating CommonService CR with license acceptance...
+[0;34m[INFO][0m Cleaning up temporary files...
+[0;36m
+==================================================
+   IBM Software Hub Installation Script
+   Cluster Access Only Mode
+==================================================
+[0m
+[0;34m[INFO][0m Installation started at Fri Aug 22 00:30:30 EDT 2025
+[0;34m[INFO][0m Log file: /Users/glenio.borges/workspace/ibm-software-hub/ibm-software-hub-install.log
+[0;34m[INFO][0m Configuration loaded from /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Using existing configuration
+[0;34m[INFO][0m Available phases:
+[0;34m[INFO][0m 1. Prerequisites Check
+[0;34m[INFO][0m 2. Cluster Verification
+[0;34m[INFO][0m 3. Configuration Collection
+[0;34m[INFO][0m 4. Cluster Preparation
+[0;34m[INFO][0m 5. Instance Preparation
+[0;34m[INFO][0m 6. Software Hub Installation
+[0;34m[INFO][0m 7. Control Plane Setup
+[0;34m[INFO][0m 8. Services Installation
+[0;34m[INFO][0m 9. Post-Installation Tasks
+[0;34m[INFO][0m Starting Software Hub Installation
+[0;35m[STEP][0m Phase 6: Software Hub Installation
+[0;34m[INFO][0m Installing IBM Software Hub operators...
+[0;34m[INFO][0m Installing foundational services...
+[1;33m[WARNING][0m ibm-common-services namespace is stuck terminating, using alternative name
+[0;34m[INFO][0m Creating ibm-common-services-v2 namespace...
+[0;34m[INFO][0m Waiting for namespace to be ready...
+[0;34m[INFO][0m Waiting for foundational services to be ready...
+[0;34m[INFO][0m Waiting... (15/600 seconds)
+[0;32m[SUCCESS][0m Foundational services installed successfully in ibm-common-services-v2
+[0;34m[INFO][0m Creating CommonService CR with license acceptance...
+[0;34m[INFO][0m Temporarily disabling validating webhook to allow CommonService creation...
+[0;34m[INFO][0m Creating new CommonService CR...
+[0;34m[INFO][0m Waiting for operator to stabilize after license acceptance...
+[0;34m[INFO][0m Operator status: Running, waiting... (1/6)
+[0;34m[INFO][0m Operator status: CrashLoopBackOff, waiting... (2/6)
+[0;34m[INFO][0m Operator status: Running, waiting... (3/6)
+[0;34m[INFO][0m Operator status: CrashLoopBackOff, waiting... (4/6)
+[0;34m[INFO][0m === IBM Software Hub Status ===
+[0;34m[INFO][0m Control Plane Status:
+[0;34m[INFO][0m 
+[0;34m[INFO][0m Pods Status:
+[0;34m[INFO][0m 
+[0;34m[INFO][0m Services Status:
+[0;34m[INFO][0m 
+[0;34m[INFO][0m Routes:
+[0;34m[INFO][0m 
+[0;34m[INFO][0m Storage:
+[0;34m[INFO][0m Cleaning up temporary files...
+[0;34m[INFO][0m Operator status: Running, waiting... (5/6)
+[0;34m[INFO][0m Operator status: CrashLoopBackOff, waiting... (6/6)
+[0;34m[INFO][0m Installing IBM Software Hub operator...
+[0;34m[INFO][0m Creating namespace-scope ConfigMap...
+[0;34m[INFO][0m Setting up pull secrets in operators namespace...
+[1;33m[WARNING][0m Failed to create pull secret in operators namespace
+[0;34m[INFO][0m Waiting for subscription to be processed...
+[0;31m[ERROR][0m Installation interrupted
+[0;34m[INFO][0m Cleaning up temporary files...
+[0;36m
+==================================================
+   IBM Software Hub Installation Script
+   Cluster Access Only Mode
+==================================================
+[0m
+[0;34m[INFO][0m Installation started at Fri Aug 22 00:36:17 EDT 2025
+[0;34m[INFO][0m Log file: /Users/glenio.borges/workspace/ibm-software-hub/ibm-software-hub-install.log
+[0;34m[INFO][0m Configuration loaded from /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Using existing configuration
+[0;34m[INFO][0m Available phases:
+[0;34m[INFO][0m 1. Prerequisites Check
+[0;34m[INFO][0m 2. Cluster Verification
+[0;34m[INFO][0m 3. Configuration Collection
+[0;34m[INFO][0m 4. Cluster Preparation
+[0;34m[INFO][0m 5. Instance Preparation
+[0;34m[INFO][0m 6. Software Hub Installation
+[0;34m[INFO][0m 7. Control Plane Setup
+[0;34m[INFO][0m 8. Services Installation
+[0;34m[INFO][0m 9. Post-Installation Tasks
+[0;34m[INFO][0m Starting Software Hub Installation
+[0;35m[STEP][0m Phase 6: Software Hub Installation
+[0;34m[INFO][0m Installing IBM Software Hub operators...
+[0;34m[INFO][0m Installing foundational services...
+[1;33m[WARNING][0m ibm-common-services namespace is stuck terminating, using alternative name
+[0;34m[INFO][0m Ensuring single OperatorGroup in ibm-common-services-v2...
+[0;34m[INFO][0m Waiting for IBM Common Service operator CSV to succeed...
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m Waiting for CSV... (60/900 seconds)
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m Waiting for CSV... (120/900 seconds)
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m Waiting for CSV... (180/900 seconds)
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m Waiting for CSV... (240/900 seconds)
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m Waiting for CSV... (300/900 seconds)
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m Waiting for CSV... (360/900 seconds)
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Installing
+[0;34m[INFO][0m CSV ibm-common-service-operator.v4.6.17 phase: Failed
+[0;31m[ERROR][0m IBM Common Service operator installation failed
+[0;34m[INFO][0m Cleaning up temporary files...
+[1;33m[WARNING][0m This will remove all IBM Software Hub components from the cluster
+[0;34m[INFO][0m Cleaning up IBM Software Hub installation...
+[0;32m[SUCCESS][0m Cleanup completed
+[0;34m[INFO][0m Cleaning up temporary files...
+[0;36m
+==================================================
+   IBM Software Hub Installation Script
+   Cluster Access Only Mode
+==================================================
+[0m
+[0;34m[INFO][0m Installation started at Fri Aug 22 00:49:24 EDT 2025
+[0;34m[INFO][0m Log file: /Users/glenio.borges/workspace/ibm-software-hub/ibm-software-hub-install.log
+[0;34m[INFO][0m Configuration loaded from /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Using existing configuration
+[0;34m[INFO][0m Available phases:
+[0;34m[INFO][0m 1. Prerequisites Check
+[0;34m[INFO][0m 2. Cluster Verification
+[0;34m[INFO][0m 3. Configuration Collection
+[0;34m[INFO][0m 4. Cluster Preparation
+[0;34m[INFO][0m 5. Instance Preparation
+[0;34m[INFO][0m 6. Software Hub Installation
+[0;34m[INFO][0m 7. Control Plane Setup
+[0;34m[INFO][0m 8. Services Installation
+[0;34m[INFO][0m 9. Post-Installation Tasks
+[0;34m[INFO][0m Starting Cluster Preparation
+[0;35m[STEP][0m Phase 4: Cluster Preparation
+[0;34m[INFO][0m Checking for terminating namespaces...
+[1;33m[WARNING][0m Found terminating namespace: ibm-common-services
+[0;34m[INFO][0m Waiting for ibm-common-services namespace to be completely removed...
+[0;34m[INFO][0m Still terminating... (5/300 seconds)
+[0;34m[INFO][0m Still terminating... (10/300 seconds)
+[0;34m[INFO][0m Still terminating... (15/300 seconds)
+[0;34m[INFO][0m Still terminating... (20/300 seconds)
+[0;34m[INFO][0m Still terminating... (25/300 seconds)
+[0;34m[INFO][0m Still terminating... (30/300 seconds)
+[0;34m[INFO][0m Still terminating... (35/300 seconds)
+[0;34m[INFO][0m Still terminating... (40/300 seconds)
+[0;34m[INFO][0m Still terminating... (45/300 seconds)
+[0;34m[INFO][0m Still terminating... (50/300 seconds)
+[0;34m[INFO][0m Still terminating... (55/300 seconds)
+[0;34m[INFO][0m Still terminating... (60/300 seconds)
+[0;34m[INFO][0m Still terminating... (65/300 seconds)
+[0;34m[INFO][0m Still terminating... (70/300 seconds)
+[0;34m[INFO][0m Still terminating... (75/300 seconds)
+[0;34m[INFO][0m Still terminating... (80/300 seconds)
+[0;34m[INFO][0m Still terminating... (85/300 seconds)
+[0;34m[INFO][0m Still terminating... (90/300 seconds)
+[0;34m[INFO][0m Still terminating... (95/300 seconds)
+[0;34m[INFO][0m Still terminating... (100/300 seconds)
+[0;34m[INFO][0m Still terminating... (105/300 seconds)
+[0;34m[INFO][0m Still terminating... (110/300 seconds)
+[0;34m[INFO][0m Still terminating... (115/300 seconds)
+[0;34m[INFO][0m Still terminating... (120/300 seconds)
+[0;34m[INFO][0m Still terminating... (125/300 seconds)
+[0;34m[INFO][0m Still terminating... (130/300 seconds)
+[0;34m[INFO][0m Still terminating... (135/300 seconds)
+[0;34m[INFO][0m Still terminating... (140/300 seconds)
+[0;34m[INFO][0m Still terminating... (145/300 seconds)
+[0;34m[INFO][0m Still terminating... (150/300 seconds)
+[0;34m[INFO][0m Still terminating... (155/300 seconds)
+[0;34m[INFO][0m Still terminating... (160/300 seconds)
+[0;34m[INFO][0m Still terminating... (165/300 seconds)
+[0;31m[ERROR][0m Installation interrupted
+[0;34m[INFO][0m Cleaning up temporary files...
+[1;33m[WARNING][0m This will remove all IBM Software Hub components from the cluster
+[0;34m[INFO][0m Cleaning up IBM Software Hub installation...
+[0;31m[ERROR][0m Installation interrupted
+[0;34m[INFO][0m Cleaning up temporary files...
+[1;33m[WARNING][0m This will remove all IBM Software Hub components from the cluster
+[0;34m[INFO][0m Cleaning up IBM Software Hub installation...
+[0;31m[ERROR][0m Installation interrupted
+[0;34m[INFO][0m Cleaning up temporary files...
+[0;36m
+==================================================
+   IBM Software Hub Installation Script
+   Cluster Access Only Mode
+==================================================
+[0m
+[0;34m[INFO][0m Installation started at Fri Aug 22 00:58:50 EDT 2025
+[0;34m[INFO][0m Log file: /Users/glenio.borges/workspace/ibm-software-hub/ibm-software-hub-install.log
+[0;34m[INFO][0m Configuration loaded from /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Using existing configuration
+[0;34m[INFO][0m Starting Prerequisites Check
+[0;35m[STEP][0m Phase 1: Prerequisites Check
+[0;34m[INFO][0m Checking required tools...
+[0;34m[INFO][0m cpd-cli version: 14.2.0
+5.2.0
+[0;32m[SUCCESS][0m Phase 1 completed successfully
+[0;32m[SUCCESS][0m Prerequisites Check completed
+[0;32m[SUCCESS][0m Configuration saved to /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Starting Cluster Verification
+[0;35m[STEP][0m Phase 2: Cluster Verification
+[0;34m[INFO][0m Connected to cluster: itzocp-697000z586-acc-jxng6
+[0;34m[INFO][0m OpenShift version: 4.15.56
+[0;34m[INFO][0m Cluster platform: AWS
+[0;34m[INFO][0m Checking for cert-manager operator...
+[1;33m[WARNING][0m cert-manager operator not found
+[0;34m[INFO][0m Installing cert-manager operator...
+[0;34m[INFO][0m Waiting for cert-manager operator to be ready...
+[0;34m[INFO][0m Waiting... (10/300 seconds)
+[0;34m[INFO][0m Waiting... (20/300 seconds)
+[0;34m[INFO][0m Waiting... (30/300 seconds)
+[0;34m[INFO][0m Waiting... (40/300 seconds)
+[0;34m[INFO][0m Waiting... (50/300 seconds)
+[0;34m[INFO][0m Waiting... (60/300 seconds)
+[0;34m[INFO][0m Waiting... (70/300 seconds)
+[0;34m[INFO][0m Waiting... (80/300 seconds)
+[0;34m[INFO][0m Waiting... (90/300 seconds)
+[0;34m[INFO][0m Waiting... (100/300 seconds)
+[0;34m[INFO][0m Waiting... (110/300 seconds)
+[0;34m[INFO][0m Waiting... (120/300 seconds)
+[0;34m[INFO][0m Waiting... (130/300 seconds)
+[0;34m[INFO][0m Waiting... (140/300 seconds)
+[0;34m[INFO][0m Waiting... (150/300 seconds)
+[0;34m[INFO][0m Waiting... (160/300 seconds)
+[0;34m[INFO][0m Waiting... (170/300 seconds)
+[0;34m[INFO][0m Waiting... (180/300 seconds)
+[0;34m[INFO][0m Waiting... (190/300 seconds)
+[0;34m[INFO][0m Waiting... (200/300 seconds)
+[0;34m[INFO][0m Waiting... (210/300 seconds)
+[0;34m[INFO][0m Waiting... (220/300 seconds)
+[0;34m[INFO][0m Waiting... (230/300 seconds)
+[0;34m[INFO][0m Waiting... (240/300 seconds)
+[0;34m[INFO][0m Waiting... (250/300 seconds)
+[0;34m[INFO][0m Waiting... (260/300 seconds)
+[0;34m[INFO][0m Waiting... (270/300 seconds)
+[0;34m[INFO][0m Waiting... (280/300 seconds)
+[0;34m[INFO][0m Waiting... (290/300 seconds)
+[0;34m[INFO][0m Waiting... (300/300 seconds)
+[0;32m[SUCCESS][0m cert-manager operator installed successfully
+[0;34m[INFO][0m Checking available storage classes...
+[0;34m[INFO][0m Available storage classes:
+[0;34m[INFO][0m   - gp2-csi
+[0;34m[INFO][0m   - gp3-csi (default)
+[0;32m[SUCCESS][0m Phase 2 completed successfully
+[0;32m[SUCCESS][0m Cluster Verification completed
+[0;32m[SUCCESS][0m Configuration saved to /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Starting Configuration Collection
+[0;35m[STEP][0m Phase 3: Configuration Collection
+[0;34m[INFO][0m Configuring storage...
+[0;34m[INFO][0m Available IBM Software Hub services:
+[0;34m[INFO][0m Select services to install (comma-separated):
+[0;34m[INFO][0m 1. watson-studio
+[0;34m[INFO][0m 2. watson-machine-learning
+[0;34m[INFO][0m 3. watson-discovery
+[0;34m[INFO][0m 4. cognos-analytics
+[0;34m[INFO][0m 5. datastage
+[0;34m[INFO][0m 6. data-virtualization
+[0;34m[INFO][0m 7. db2
+[0;34m[INFO][0m 8. db2-warehouse
+[0;34m[INFO][0m 9. openscale
+[0;34m[INFO][0m 10. watson-assistant
+[0;34m[INFO][0m 11. watsonx-ai
+[0;34m[INFO][0m 12. watsonx-data
+[0;34m[INFO][0m 13. watsonx-governance
+[0;34m[INFO][0m Selected services: watsonx-data
+[0;32m[SUCCESS][0m Configuration saved to /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;32m[SUCCESS][0m Phase 3 completed successfully
+[0;32m[SUCCESS][0m Configuration Collection completed
+[0;32m[SUCCESS][0m Configuration saved to /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Starting Cluster Preparation
+[0;35m[STEP][0m Phase 4: Cluster Preparation
+[0;34m[INFO][0m Checking for terminating namespaces...
+[0;34m[INFO][0m Updating global image pull secret...
+[0;32m[SUCCESS][0m Global image pull secret updated
+[0;34m[INFO][0m Creating operators namespace: cpd-operators
+[0;34m[INFO][0m Installing IBM Operator Catalog...
+[0;34m[INFO][0m Waiting for IBM Operator Catalog to be ready...
+[0;34m[INFO][0m Installing IBM License Service...
+[0;34m[INFO][0m Installing scheduling service...
+[0;34m[INFO][0m Creating ibm-cpd-scheduler namespace...
+[0;34m[INFO][0m Waiting for namespace to be ready...
+[0;34m[INFO][0m Waiting for scheduling service operator to be ready...
+[0;34m[INFO][0m Waiting... (10/300 seconds)
+[0;34m[INFO][0m Waiting... (20/300 seconds)
+[0;34m[INFO][0m Waiting... (30/300 seconds)
+[0;34m[INFO][0m Waiting... (40/300 seconds)
+[0;34m[INFO][0m Waiting... (50/300 seconds)
+[0;34m[INFO][0m Waiting... (60/300 seconds)
+[0;34m[INFO][0m Waiting... (70/300 seconds)
+[0;34m[INFO][0m Waiting... (80/300 seconds)
+[0;34m[INFO][0m Waiting... (90/300 seconds)
+[0;34m[INFO][0m Waiting... (100/300 seconds)
+[0;34m[INFO][0m Waiting... (110/300 seconds)
+[0;34m[INFO][0m Waiting... (120/300 seconds)
+[0;34m[INFO][0m Waiting... (130/300 seconds)
+[0;34m[INFO][0m Waiting... (140/300 seconds)
+[0;34m[INFO][0m Waiting... (150/300 seconds)
+[0;34m[INFO][0m Waiting... (160/300 seconds)
+[0;34m[INFO][0m Waiting... (170/300 seconds)
+[0;34m[INFO][0m Waiting... (180/300 seconds)
+[0;34m[INFO][0m Waiting... (190/300 seconds)
+[0;34m[INFO][0m Waiting... (200/300 seconds)
+[0;34m[INFO][0m Waiting... (210/300 seconds)
+[0;34m[INFO][0m Waiting... (220/300 seconds)
+[0;34m[INFO][0m Waiting... (230/300 seconds)
+[0;34m[INFO][0m Waiting... (240/300 seconds)
+[0;34m[INFO][0m Waiting... (250/300 seconds)
+[0;34m[INFO][0m Waiting... (260/300 seconds)
+[0;34m[INFO][0m Waiting... (270/300 seconds)
+[0;34m[INFO][0m Waiting... (280/300 seconds)
+[0;34m[INFO][0m Waiting... (290/300 seconds)
+[0;34m[INFO][0m Waiting... (300/300 seconds)
+[1;33m[WARNING][0m Scheduling service installation timeout, but continuing...
+[0;32m[SUCCESS][0m Phase 4 completed successfully
+[0;32m[SUCCESS][0m Cluster Preparation completed
+[0;32m[SUCCESS][0m Configuration saved to /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Starting Instance Preparation
+[0;35m[STEP][0m Phase 5: Instance Preparation
+[0;34m[INFO][0m Creating instance namespace: cpd-instance
+[0;34m[INFO][0m Setting up pull secrets in instance namespace...
+[0;34m[INFO][0m Creating service accounts and permissions...
+[0;32m[SUCCESS][0m Phase 5 completed successfully
+[0;32m[SUCCESS][0m Instance Preparation completed
+[0;32m[SUCCESS][0m Configuration saved to /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;34m[INFO][0m Starting Software Hub Installation
+[0;35m[STEP][0m Phase 6: Software Hub Installation
+[0;34m[INFO][0m Installing IBM Software Hub operators...
+[0;34m[INFO][0m Installing foundational services...
+[0;34m[INFO][0m Creating ibm-common-services namespace...
+[0;34m[INFO][0m Waiting for namespace to be ready...
+[0;34m[INFO][0m Ensuring single OperatorGroup in ibm-common-services...
+[0;34m[INFO][0m Waiting for IBM Common Service operator CSV to succeed...
+[0;34m[INFO][0m Cleaning up temporary files...
+[0;36m
+==================================================
+   IBM Software Hub Installation Script
+   Cluster Access Only Mode
+==================================================
+[0m
+[0;34m[INFO][0m Installation started at Fri Aug 22 09:01:11 EDT 2025
+[0;34m[INFO][0m Log file: /Users/glenio.borges/workspace/ibm-software-hub/ibm-software-hub-install.log
+[0;34m[INFO][0m Configuration loaded from /Users/glenio.borges/workspace/ibm-software-hub/installation-config.env
+[0;31m[ERROR][0m Installation interrupted
+[0;34m[INFO][0m Cleaning up temporary files...

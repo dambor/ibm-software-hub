@@ -1,0 +1,80 @@
+Health Check Report
+Healthcheck Name,Description,Status,Warning,Information
+Pod Healthcheck,Checks if all relevant pods are up and running,Success,,
+
+Healthcheck Name,Description,Status,Warning,Information
+Pod Usage Healthcheck,Checks if pod resource usage is within CPU and memory limits,Success,,
+
+Healthcheck Name,Description,Status,Warning,Information
+Cluster Service Versions Healthcheck,Checks if cluster service versions have succeeded,Success,,
+
+Healthcheck Name,Description,Status,Warning,Information
+Catalog Source Healthcheck,Checks if catalog sources are ready,Skip,,
+
+Healthcheck Name,Description,Status,Warning,Information
+Install Plan Healthcheck,Checks if approval policies of the install plans are automatic,Success,,
+
+Healthcheck Name,Description,Status,Warning,Information
+Subscriptions Healthcheck,Checks if subscriptions have an installed CSV,Success,,
+
+Healthcheck Name,Description,Status,Warning,Information
+Persistent Volume Claim Healthcheck,Checks if PVCs are bound,Skip,,
+
+Healthcheck Name,Description,Status,Warning,Information
+Deployment Healthcheck,Checks if deployments have the desired replicas running,Success,,
+
+Healthcheck Name,Description,Status,Warning,Information
+Namespace Scopes Healthcheck,Checks if namespace scopes of namespace members are validated,Skip,,
+
+Healthcheck Name,Description,Status,Warning,Information
+Stateful Set Healthcheck,Checks if stateful sets have the desired replicas running,Skip,,
+
+Healthcheck Name,Description,Status,Warning,Information
+Common Services Healthcheck,Checks if the commonservice custom resource has succeeded,Skip,,
+
+Healthcheck Name,Description,Status,Warning,Information
+Custom Resource Healthcheck,Checks if custom resources have succeeded,Skip,,
+
+Healthcheck Name,Description,Status,Warning,Information
+Operand Requests Healthcheck,Checks if the operand requests are running,Skip,,
+
+Health Check Report
+Healthcheck Name,Description,Status,Warning,Information
+Pod Healthcheck,Checks if all relevant pods are up and running,Success,,
+
+Healthcheck Name,Description,Status,Warning,Information
+Pod Usage Healthcheck,Checks if pod resource usage is within CPU and memory limits,Success,,
+
+Healthcheck Name,Description,Status,Warning,Information
+Cluster Service Versions Healthcheck,Checks if cluster service versions have succeeded,Success,,
+
+Healthcheck Name,Description,Status,Warning,Information
+Catalog Source Healthcheck,Checks if catalog sources are ready,Skip,,
+
+Healthcheck Name,Description,Status,Warning,Information
+Install Plan Healthcheck,Checks if approval policies of the install plans are automatic,Success,,
+
+Healthcheck Name,Description,Status,Warning,Information
+Subscriptions Healthcheck,Checks if subscriptions have an installed CSV,Success,,
+
+Healthcheck Name,Description,Status,Warning,Information
+Persistent Volume Claim Healthcheck,Checks if PVCs are bound,Skip,,
+
+Healthcheck Name,Description,Status,Warning,Information
+Deployment Healthcheck,Checks if deployments have the desired replicas running,Success,,
+
+Healthcheck Name,Description,Status,Warning,Information
+Namespace Scopes Healthcheck,Checks if namespace scopes of namespace members are validated,Skip,,
+
+Healthcheck Name,Description,Status,Warning,Information
+Stateful Set Healthcheck,Checks if stateful sets have the desired replicas running,Skip,,
+
+Healthcheck Name,Description,Status,Warning,Information
+Common Services Healthcheck,Checks if the commonservice custom resource has succeeded,Skip,,
+
+Healthcheck Name,Description,Status,Warning,Information
+Custom Resource Healthcheck,Checks if custom resources have succeeded,Skip,,
+
+Healthcheck Name,Description,Status,Warning,Information
+Operand Requests Healthcheck,Checks if the operand requests are running,Skip,,
+

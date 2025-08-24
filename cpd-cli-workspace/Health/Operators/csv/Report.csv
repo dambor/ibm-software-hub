@@ -1,0 +1,77 @@
+
+Resource,Warning,Information
+CLUSTER SERVICE VERSIONS INFORMATION,,
+NAMESPACE,NAME,DISPLAY,VERSION,REPLACES,PHASE
+cpd-operators,cert-manager.v1.16.5,cert-manager,1.16.5,cert-manager.v1.16.1,Succeeded
+cpd-operators,cpd-platform-operator.v5.2.0,Cloud Pak for Data Platform Operator,5.2.0,,Succeeded
+cpd-operators,ibm-common-service-operator.v3.23.14,IBM Cloud Pak foundational services,3.23.14,,Succeeded
+
+Resource,Warning,Information
+CATALOG SOURCE INFORMATION,,"Could not find catalog sources for namespace cpd-operators, continuing with other namespaces if applicable. "
+NAMESPACE,NAME,DISPLAY,TYPE,PUBLISHER,LAST OBSERVED STATE,ADDRESS
+
+Resource,Warning,Information
+SUBSCRIPTION INFORMATION,,
+NAMESPACE,NAME,PACKAGE,SOURCE,CHANNEL,INSTALLED CSV
+cpd-operators,cpd-platform-operator,cpd-platform-operator,ibm-operator-catalog,v5.2,cpd-platform-operator.v5.2.0
+cpd-operators,ibm-common-service-operator-v3.23-ibm-operator-catalog-openshift-marketplace,ibm-common-service-operator,ibm-operator-catalog,v3.23,ibm-common-service-operator.v3.23.14
+
+Resource,Warning,Information
+INSTALL PLAN INFORMATION,,
+NAMESPACE,NAME,CSV,APPROVAL,APPROVED
+cpd-operators,install-9q9tt,ibm-common-service-operator.v3.23.14,Automatic,true
+
+Resource,Warning,Information
+OPERATOR GROUP INFORMATION,,
+NAMESPACE,NAME
+cpd-operators,operatorgroup
+
+Resource,Warning,Information
+NAMESPACE SCOPES INFORMATION,,"Could not find NSSs for namespace cpd-operators, continuing with other namespaces if applicable. "
+NAMESPACE,NAME
+
+Resource,Warning,Information
+DEPLOYMENT INFORMATION,,
+NAMESPACE,NAME,READY,UP-TO-DATE,AVAILABLE,AGE
+cpd-operators,cpd-platform-operator-manager,1,1,1,11h
+cpd-operators,ibm-common-service-operator,1,1,1,11h
+
+Resource,Warning,Information
+STATEFUL SET INFORMATION,,"Could not find stateful sets for namespace cpd-operators, continuing with other namespaces if applicable. "
+NAMESPACE,NAME,READY,AVAILABLE,AGE
+
+Resource,Warning,Information
+PODS INFORMATION,,
+NAMESPACE,NAME,READY,PHASE,RESTARTS,AGE,CPU_REQUEST,CPU_LIMIT,CPU_USAGE,CPU_USAGE_%,MEMORY_REQUEST,MEMORY_LIMIT,MEMORY_USAGE,MEMORY_USAGE_%
+cpd-operators,cpd-platform-operator-manager-7d69759558-xv8sr,1/1,Running,0,11h,100 mCPU,500 mCPU,65 mCPU,13.00 %,256 MiB,1024 MiB,127 MiB,12.40 %
+cpd-operators,ibm-common-service-operator-84594f7b69-vrcmf,1/1,Running,1,11h,100 mCPU,500 mCPU,0 mCPU,0.00 %,200 MiB,512 MiB,13 MiB,2.54 %
+
+Resource,Warning,Information
+PERSISTENT VOLUME CLAIMS INFORMATION,,"Could not find PVC for namespace cpd-operators, continuing with other namespaces if applicable. "
+NAME,STATUS,VOLUME,CAPACITY,ACCESS MODES,STORAGE CLASS,AGE
+
+Resource,Warning,Information
+OPERAND REQUEST INFORMATION,,"Could not find operand requests for namespace cpd-operators, continuing with other namespaces if applicable. "
+NAMESPACE,NAME,PHASE
+
+Resource,Warning,Information
+CONFIGMAP INFORMATION,,
+NAMESPACE,NAME,NUMBER OF DATA KEYS
+cpd-operators,ibm-bedrock-version,1
+cpd-operators,kube-root-ca.crt,1
+cpd-operators,namespace-scope,1
+cpd-operators,openshift-service-ca.crt,1
+cpd-operators,product-configmap,9
+
+Resource,Warning,Information
+SVC INFORMATION,,
+NAMESPACE,NAME,TYPE,CLUSTERIP,PORT
+cpd-operators,cpd-platform-operator-controller-manager-metrics-service,ClusterIP,172.30.66.188,8443
+
+Resource,Warning,Information
+COMMON SERVICES INFORMATION,,Not found common services custom resources in cpd-operators namespace. 
+NAMESPACE,NAME,PHASE
+
+Resource,Warning,Information
+CUSTOM RESOURCES INFORMATION,,
+

@@ -1,0 +1,22 @@
+[0;36m[INFO][0m Loading configuration from installation_config.env
+[2025-08-20 23:03:46 UTC] [INFO] Loading configuration from installation_config.env
+[0;36m[INFO][0m Command: status
+[2025-08-20 23:03:46 UTC] [INFO] Command: status
+[0;36m[INFO][0m Log file: hub-install-20250820-230346.log
+[2025-08-20 23:03:46 UTC] [INFO] Log file: hub-install-20250820-230346.log
+[0;36m[INFO][0m Checking IBM Software Hub installation status...
+[2025-08-20 23:03:46 UTC] [INFO] Checking IBM Software Hub installation status...
+[0;36m[INFO][0m Namespace 'cpd-operators' exists
+[2025-08-20 23:03:46 UTC] [INFO] Namespace 'cpd-operators' exists
+[0;36m[INFO][0m Namespace 'cpd-instance' exists
+[2025-08-20 23:03:47 UTC] [INFO] Namespace 'cpd-instance' exists
+[0;36m[INFO][0m Namespace 'ibm-licensing' exists
+[2025-08-20 23:03:47 UTC] [INFO] Namespace 'ibm-licensing' exists
+[0;36m[INFO][0m Checking operators...
+[2025-08-20 23:03:47 UTC] [INFO] Checking operators...
+[0;36m[INFO][0m IBM Software Hub instances found:        1
+[2025-08-20 23:03:48 UTC] [INFO] IBM Software Hub instances found:        1
+[0;36m[INFO][0m Instance: ibmcpd-cr - Status: 
+[2025-08-20 23:03:48 UTC] [INFO] Instance: ibmcpd-cr - Status: 
+[0;32m[SUCCESS][0m Command 'status' completed successfully
+[2025-08-20 23:03:49 UTC] [SUCCESS] Command 'status' completed successfully

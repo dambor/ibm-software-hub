@@ -1,0 +1,9 @@
+[0;35m[STEP 1][0m Detecting cloud platform...
+[0;32m[SUCCESS][0m Detected AWS OpenShift cluster
+[0;36m[INFO][0m Cloud platform: aws
+[0;35m[STEP 2][0m Configuring storage...
+[0;36m[INFO][0m Recommended storage classes for aws:
+[0;32m[SUCCESS][0m Storage class 'gp3-csi' validated
+[0;36m[INFO][0m Storage class: gp3-csi
+[0;35m[STEP 3][0m Validating prerequisites...
+[0;31m[ERROR][0m Entitlement key appears to be invalid

@@ -1,0 +1,95 @@
+[0;36m[INFO][0m Starting IBM Software Hub installation with all fixes...
+[0;36m[INFO][0m Validating OpenShift cluster...
+[0;32m[SUCCESS][0m Connected to OpenShift cluster (version: 4.18.19)
+[0;36m[INFO][0m Validating cluster permissions...
+[0;32m[SUCCESS][0m Cluster admin permissions confirmed
+[0;36m[INFO][0m Validating storage class...
+[0;32m[SUCCESS][0m Storage class 'ibmc-vpc-block-10iops-tier' available
+[0;36m[INFO][0m Validating IBM entitlement key...
+[0;32m[SUCCESS][0m IBM entitlement key provided
+[0;36m[INFO][0m Creating required namespaces...
+[0;36m[INFO][0m Namespace already exists: cpd-operators
+[0;36m[INFO][0m Namespace already exists: cpd-instance
+[0;36m[INFO][0m Installing IBM Operator Catalog...
+[0;32m[SUCCESS][0m IBM Operator Catalog installed
+[0;36m[INFO][0m Applying IBM minimum RBAC requirements...
+[0;32m[SUCCESS][0m IBM minimum RBAC requirements applied
+[0;36m[INFO][0m Creating IBM entitlement secrets...
+[0;32m[SUCCESS][0m Created entitlement secret in namespace: cpd-operators
+[0;32m[SUCCESS][0m Created entitlement secret in namespace: cpd-instance
+[0;36m[INFO][0m Installing IBM Software Hub Platform Operator...
+[0;36m[INFO][0m Waiting for platform operator to install...
+[0;32m[SUCCESS][0m Platform operator installed successfully
+[0;36m[INFO][0m Creating required ConfigMaps with correct versions...
+[0;32m[SUCCESS][0m Required ConfigMaps created with correct versions
+[0;36m[INFO][0m Creating ODLM proxy deployment (FIX 1: ODLM connectivity)...
+[0;32m[SUCCESS][0m ODLM proxy deployment created
+[0;36m[INFO][0m Creating CommonService CR in cpd-operators namespace (FIX 2: CommonService location)...
+[0;32m[SUCCESS][0m CommonService CR created in cpd-operators namespace
+[0;36m[INFO][0m Installing required operators (FIX 3: Missing operators)...
+[0;36m[INFO][0m Installing ibm-commonui-operator...
+[0;36m[INFO][0m Waiting for CommonUI operator to install...
+[0;32m[SUCCESS][0m CommonUI operator installed successfully
+[0;36m[INFO][0m Creating IBM Software Hub instance...
+[0;32m[SUCCESS][0m IBM Software Hub instance created
+[0;36m[INFO][0m Creating corrected OperandRequests (FIX 4: Operator name corrections)...
+[0;36m[INFO][0m Waiting for IBM Software Hub CR to be available...
+[0;36m[INFO][0m Waiting for platform operator to start processing...
+[0;36m[INFO][0m Creating zen-service OperandRequest with correct operator name...
+[0;36m[INFO][0m Creating zen-operator OperandRequest...
+[0;32m[SUCCESS][0m Corrected OperandRequests created
+[0;36m[INFO][0m Monitoring IBM Software Hub installation progress...
+[0;36m[INFO][0m Installation in progress... (0s elapsed)
+[0;36m[INFO][0m Installation in progress... (30s elapsed)
+[0;36m[INFO][0m Installation in progress... (60s elapsed)
+[0;36m[INFO][0m Installation in progress... (90s elapsed)
+[0;36m[INFO][0m Installation in progress... (120s elapsed)
+[0;36m[INFO][0m Installation in progress... (150s elapsed)
+[0;36m[INFO][0m Installation in progress... (180s elapsed)
+[0;36m[INFO][0m Installation in progress... (210s elapsed)
+[0;36m[INFO][0m Installation in progress... (240s elapsed)
+[0;36m[INFO][0m Installation in progress... (270s elapsed)
+[0;36m[INFO][0m Installation in progress... (300s elapsed)
+[0;36m[INFO][0m Installation in progress... (330s elapsed)
+[0;36m[INFO][0m Installation in progress... (360s elapsed)
+[0;36m[INFO][0m Installation in progress... (390s elapsed)
+[0;36m[INFO][0m Installation in progress... (420s elapsed)
+[0;36m[INFO][0m Installation in progress... (450s elapsed)
+[0;36m[INFO][0m Installation in progress... (480s elapsed)
+[0;36m[INFO][0m Installation in progress... (510s elapsed)
+[0;36m[INFO][0m Installation in progress... (540s elapsed)
+[0;36m[INFO][0m Installation in progress... (570s elapsed)
+[0;36m[INFO][0m Installation in progress... (600s elapsed)
+[0;36m[INFO][0m Installation in progress... (630s elapsed)
+[0;36m[INFO][0m Installation in progress... (660s elapsed)
+[0;36m[INFO][0m Installation in progress... (690s elapsed)
+[0;36m[INFO][0m Installation in progress... (720s elapsed)
+[0;36m[INFO][0m Installation in progress... (750s elapsed)
+[0;36m[INFO][0m Installation in progress... (780s elapsed)
+[0;36m[INFO][0m Installation in progress... (810s elapsed)
+[0;36m[INFO][0m Installation in progress... (840s elapsed)
+[0;36m[INFO][0m Installation in progress... (870s elapsed)
+[0;36m[INFO][0m Installation in progress... (900s elapsed)
+[0;36m[INFO][0m Installation in progress... (930s elapsed)
+[0;36m[INFO][0m Installation in progress... (960s elapsed)
+[0;36m[INFO][0m Installation in progress... (990s elapsed)
+[0;36m[INFO][0m Installation in progress... (1020s elapsed)
+[0;36m[INFO][0m Installation in progress... (1050s elapsed)
+[0;36m[INFO][0m Installation in progress... (1080s elapsed)
+[0;36m[INFO][0m Installation in progress... (1110s elapsed)
+[0;36m[INFO][0m Installation in progress... (1140s elapsed)
+[0;36m[INFO][0m Installation in progress... (1170s elapsed)
+[0;36m[INFO][0m Installation in progress... (1200s elapsed)
+[0;36m[INFO][0m Installation in progress... (1230s elapsed)
+[0;36m[INFO][0m Installation in progress... (1260s elapsed)
+[0;36m[INFO][0m Installation in progress... (1290s elapsed)
+[0;36m[INFO][0m Installation in progress... (1320s elapsed)
+[0;36m[INFO][0m Installation in progress... (1350s elapsed)
+[0;36m[INFO][0m Installation in progress... (1380s elapsed)
+[0;36m[INFO][0m Installation in progress... (1410s elapsed)
+[0;36m[INFO][0m Installation in progress... (1440s elapsed)
+[0;36m[INFO][0m Installation in progress... (1470s elapsed)
+[0;36m[INFO][0m Installation in progress... (1500s elapsed)
+[0;36m[INFO][0m Installation in progress... (1530s elapsed)
+[0;36m[INFO][0m Installation in progress... (1560s elapsed)
+[0;31m[ERROR][0m IBM Software Hub installation failed

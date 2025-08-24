@@ -1,0 +1,127 @@
+# swh.config.yaml — tailored starter config for swh.py
+# Adjust channels, API versions, and storage classes to match your catalogs.
+# This config lets you keep code stable while swapping operator channels/CRs per environment.
+
+namespace: sw-hub
+operators_namespace: sw-hub-operators
+
+# Storage classes (override at CLI if needed)
+storage_class_block: ocs-storagecluster-ceph-rbd
+storage_class_file: ocs-storagecluster-cephfs
+
+# Operator subscriptions (OLM)
+operator_specs:
+  cpd_platform:
+    package: ibm-cpd-platform-operator
+    channel: v5.2
+    source: ibm-operator-catalog
+    sourceNamespace: openshift-marketplace
+    approval: Automatic
+  watsonx_data:
+    package: ibm-watsonx-data-operator
+    channel: v2.2
+    source: ibm-operator-catalog
+    sourceNamespace: openshift-marketplace
+    approval: Automatic
+  # Optional; skip if your cluster already has it
+  ibm_foundations:
+    package: ibm-common-service-operator
+    channel: stable-v4
+    source: redhat-operators
+    sourceNamespace: openshift-marketplace
+    approval: Automatic
+    optional: true
+  # Optional; script will install if not present
+  cert_manager:
+    package: openshift-cert-manager-operator
+    channel: stable
+    source: redhat-operators
+    sourceNamespace: openshift-marketplace
+    approval: Automatic
+    optional: true
+
+# CSV name prefixes to wait for
+csv_targets:
+  cpd_platform: ibm-cpd-platform-operator
+  watsonx_data: ibm-watsonx-data-operator
+  cert_manager: cert-manager-operator
+  ibm_foundations: ibm-common-service-operator
+
+# CPD / watsonx.data CR templates
+# NOTE: Confirm apiVersion/kind against your installed operator version (oc api-resources | oc explain).
+cr_templates:
+  cpd_instance: |
+    apiVersion: cpd.ibm.com/v1
+    kind: CPDInstance
+    metadata:
+      name: cpd-instance
+      namespace: {operands_ns}
+    spec:
+      license:
+        accept: true
+      storageClass: {block_sc}
+  watsonx_data: |
+    apiVersion: wxd.ibm.com/v1
+    kind: WatsonxData
+    metadata:
+      name: wxd
+      namespace: {operands_ns}
+    spec:
+      license:
+        accept: true
+      storage:
+        blockStorageClass: {block_sc}
+        fileStorageClass: {file_sc}
+      edition: premium
+
+# DataStax Mission Control
+# Provide the path to your chart .tgz (for air-gapped, use your mirrored chart)
+datastax_chart_path: /path/to/mission-control-embedded-<VERSION>.tgz
+datastax:
+  release: mission-control
+  namespace_mode: operators
+  overrides:
+    global:
+      watchNamespaces: []   # will be filled automatically
+    ui:
+      generateOpenshiftRoute: true
+    # dex/staticPasswords can be set here with bcrypt hashes if desired
+  scc_service_accounts:
+    operators:
+      - mission-control-cass-operator
+      - mission-control-dex
+      - mission-control-k8ssandra-operator
+    operands:
+      - mission-control-mission-control-embedded
+
+# RBAC linking watsonx.data to DataStax Mission Control (HCD)
+wxd_hcd_rbac:
+  role_name: wxd-datastax-hcd-manager-role
+  role: |
+    apiVersion: rbac.authorization.k8s.io/v1
+    kind: Role
+    metadata:
+      name: wxd-datastax-hcd-manager-role
+      namespace: {operands_ns}
+    rules:
+    - apiGroups: ["mission-control.datastax.com"]
+      resources: ["missioncontrolclusters", "missioncontrolclusters/status", "missioncontrolclusters/finalizers"]
+      verbs: ["get","list","watch","create","update","patch","delete"]
+  binding: |
+    apiVersion: rbac.authorization.k8s.io/v1
+    kind: RoleBinding
+    metadata:
+      name: wxd-datastax-hcd-manager-binding
+      namespace: {operands_ns}
+    subjects:
+    - kind: ServiceAccount
+      name: wxd-editor-sa
+      namespace: {operands_ns}
+    roleRef:
+      apiGroup: rbac.authorization.k8s.io
+      kind: Role
+      name: wxd-datastax-hcd-manager-role
+  ns_annotations:
+    mission-control.datastax.com/project-name: "{operands_ns}"
+  ns_labels:
+    mission-control.datastax.com/is-project: "true"
